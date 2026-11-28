@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "width": 1920,
+  "height": 1080,
+  "artworks": [
+    {
+      "title": "The Red Kerchief",
+      "artist": "Claude Monet",
+      "artist_life": "1840–1926",
+      "date": "c. 1868–73",
+      "medium": "oil on fabric",
+      "culture": "France",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1958.39",
+      "story_en": "This painting depicts Monet's first wife, Camille, outside on a snowy day passing by the French doors of their home at Argenteuil. Her face is rendered in a radically bold Impressionist technique of mere daubs of paint quickly applied, just as the snow and trees are defined by broad, broken strokes of pure white and green. Madame Monet’s red cape draws the viewer’s attention beyond the glass of the French doors capturing her glance, a brief moment frozen in time. This painting was very special to Monet and he kept it with him for his entire life.",
+      "license": "CC0",
+      "movement": [
+        {
+          "en": "Impressionism",
+          "tr": "İzlenimcilik"
+        }
+      ],
+      "wikidata": "Q50772913",
+      "wiki_en": "The Red Cape, also sometimes known as Madame Monet or The Red Kerchief, is an oil-on-canvas snowscape by French impressionist Claude Monet, from c. 1868–1873. The painting depicts Claude Monet's first wife, Camille, dressed in a red cape, passing outside of a window.",
+      "wiki_tr": "Kırmızı Pelerin ya da bilinen diğer ismiyle Madame Monet, Fransız empresyonist ressam Claude Monet'nin y.1868-1873 yılları arasında yaptığı yağlı boya kar manzarası resmidir. Resimde, Claude Monet'nin ilk eşi olan Camille'in kırmızı bir pelerinle bir pencerenin önünden geçişi görülür.",
+      "story_tr": null,
+      "source": "cleveland",
+      "source_id": 135382,
+      "slug": "claude-monet-the-red-kerchief",
+      "image": "images/claude-monet-the-red-kerchief.jpg",
+      "source_px": [
+        2732,
+        3400
+      ]
+    },
+    {
+      "title": "La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851–1930)",
+      "artist": "Vincent van Gogh",
+      "artist_life": "1853–1890",
+      "date": "1889",
+      "medium": "Oil on canvas",
+      "culture": "Dutch",
+      "museum": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/437984",
+      "story_en": "",
+      "license": "CC0",
+      "movement": [
+        {
+          "en": "Post-impressionism",
+          "tr": "Art izlenimcilik"
+        },
+        {
+          "en": "Expressionism",
+          "tr": "dışavurumculuk"
+        }
+      ],
+      "wikidata": "Q19911437",
+      "wiki_en": null,
+      "wiki_tr": null,
+      "story_tr": null,
+      "source": "met",
+      "source_id": 437984,
+      "slug": "vincent-van-gogh-la-berceuse-woman-rocking-a-cradle-augustin",
+      "image": "images/vincent-van-gogh-la-berceuse-woman-rocking-a-cradle-augustin.jpg",
+      "source_px": [
+        3177,
+        4000
+      ]
+    },
+    {
+      "title": "Wheat Field with Cypresses",
+      "artist": "Vincent van Gogh",
+      "artist_life": "1853–1890",
+      "date": "1889",
+      "medium": "Oil on canvas",
+      "culture": "Dutch",
+      "museum": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/436535",
+      "story_en": "",
+      "license": "CC0",
+      "movement": [
+        {
+          "en": "Post-impressionism",
+          "tr": "Art izlenimcilik"
+        },
+        {
+          "en": "Expressionism",
+          "tr": "dışavurumculuk"
+        }
+      ],
+      "wikidata": "Q2271805",
+      "wiki_en": "A Wheatfield with Cypresses is the title of three similar 1889 oil paintings by Vincent van Gogh, as part of his Wheat Fields series. All were exhibited at the Saint-Paul-de-Mausole mental asylum in Saint-Rémy near Arles, France, where Van Gogh was voluntarily a patient from May 1889 to May 1890. The works were inspired by the view from the window at the asylum towards the Alpilles mountains.",
+      "wiki_tr": null,
+      "story_tr": null,
+      "source": "met",
+      "source_id": 436535,
+      "slug": "vincent-van-gogh-wheat-field-with-cypresses",
+      "image": "images/vincent-van-gogh-wheat-field-with-cypresses.jpg",
+      "source_px": [
+        4000,
+        3184
+      ]
+    },
+    {
+      "title": "The Abduction of the Sabine Women",
+      "artist": "Nicolas Poussin",
+      "artist_life": "1594–1665",
+      "date": "probably 1633–34",
+      "medium": "Oil on canvas",
+      "culture": "French",
+      "museum": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/437329",
+      "story_en": "",
+      "license": "CC0",
+      "movement": [
+        {
+          "en": "Classicism",
+          "tr": "klasikçilik"
+        }
+      ],
+      "wikidata": "Q19911410",
+      "wiki_en": null,
+      "wiki_tr": null,
+      "story_tr": null,
+      "source": "met",
+      "source_id": 437329,
+      "slug": "nicolas-poussin-the-abduction-of-the-sabine-women",
+      "image": "images/nicolas-poussin-the-abduction-of-the-sabine-women.jpg",
+      "source_px": [
+        4000,
+        2973
+      ]
+    },
+    {
+      "title": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)",
+      "artist": "Katsushika Hokusai",
+      "artist_life": "1760–1849",
+      "date": "ca. 1830–32",
+      "medium": "Woodblock print; ink and color on paper",
+      "culture": "Japan",
+      "museum": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/45434",
+      "story_en": "",
+      "license": "CC0",
+      "movement": [
+        {
+          "en": "Japonisme",
+          "tr": "Japonizm"
+        },
+        {
+          "en": "Kasei culture",
+          "tr": null
+        }
+      ],
+      "wikidata": "Q252485",
+      "wiki_en": "The Great Wave off Kanagawa  is a woodblock print by the Japanese ukiyo-e artist Hokusai (1760–1849), created in late 1831 during the Edo period of Japanese history. The print depicts three boats moving through a storm-tossed sea, with a large, cresting wave forming a spiral in the centre over the boats and Mount Fuji in the background.",
+      "wiki_tr": null,
+      "story_tr": null,
+      "source": "met",
+      "source_id": 45434,
+      "slug": "katsushika-hokusai-under-the-wave-off-kanagawa-kanagawa-oki-",
+      "image": "images/katsushika-hokusai-under-the-wave-off-kanagawa-kanagawa-oki-.jpg",
+      "source_px": [
+        3859,
+        2594
+      ]
+    }
+  ]
+}
