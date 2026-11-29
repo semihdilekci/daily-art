@@ -12,6 +12,7 @@ from PIL import Image, ImageFilter, ImageStat
 ROOT = Path(__file__).resolve().parent.parent
 W, H = 1920, 1080
 MIN_SRC = 2000          # reject sources whose long edge is smaller than this
+MIN_ASPECT = 1.25       # home screen crops to 16:9, so only landscape works
 UA = {"User-Agent": "daily-art-builder/1.0"}
 S = requests.Session(); S.headers.update(UA)
 
@@ -70,13 +71,11 @@ def wiki_summary(lang, title):
 def render(url, out):
     raw = Image.open(io.BytesIO(S.get(url, timeout=120).content)).convert("RGB")
     if max(raw.size) < MIN_SRC: raise ValueError(f"source too small {raw.size}")
-    scale = min(W / raw.width, H / raw.height)
+    if raw.width / raw.height < MIN_ASPECT: raise ValueError(f"not landscape {raw.size}")
+    # cover-scale: short side fills the screen, launcher does the final 16:9 crop
+    scale = max(W / raw.width, H / raw.height)
     art = raw.resize((round(raw.width * scale), round(raw.height * scale)), Image.LANCZOS)
-    # passe-partout: darkened average colour of the artwork
-    r, g, b = ImageStat.Stat(art.resize((64, 64))).mean
-    bg = Image.new("RGB", (W, H), tuple(int(c * 0.18) for c in (r, g, b)))
-    bg.paste(art, ((W - art.width) // 2, (H - art.height) // 2))
-    bg.save(out, "JPEG", quality=94, subsampling=0, optimize=True, progressive=True)
+    art.save(out, "JPEG", quality=94, subsampling=0, optimize=True, progressive=True)
     return raw.size
 
 def main():
@@ -98,7 +97,7 @@ def main():
             a["wikidata"] = qid
             a["wiki_en"] = wiki_summary("en", en_t)
             a["wiki_tr"] = wiki_summary("tr", tr_t)
-            a["story_tr"] = existing.get(key, {}).get("story_tr")  # filled by curation step
+            a["tr"] = existing.get(key, {}).get("tr") or {}  # curated Turkish text, kept across builds
             slug = slugify(f'{a["artist"]}-{a["title"]}')
             src = render(a.pop("image_url"), ROOT / "images" / f"{slug}.jpg")
             a.update(source=e["source"], source_id=e["id"], slug=slug, image=f"images/{slug}.jpg", source_px=list(src))
@@ -106,6 +105,16 @@ def main():
             print("ok  ", slug, src)
         except Exception as ex:
             print("FAIL", key, ex)
+    tr_file = ROOT / "curation/tr.json"
+    trs = json.loads(tr_file.read_text()) if tr_file.exists() else {}
+    for a in result:
+        t = trs.get(f"{a['source']}:{a['source_id']}", {})
+        mv = (a["movement"] or [{}])[0]
+        a["tv"] = {"title": t.get("title") or a["title"], "artist": "" if a["artist"] in ("Unknown", "") else a["artist"],
+                   "year": t.get("year") or a["date"] or "",
+                   "movement": t.get("movement") or mv.get("tr") or mv.get("en") or "",
+                   "story": t.get("story") or a.get("wiki_tr") or ""}
+        a.pop("tr", None)
     out_path.write_text(json.dumps({"version": 1, "width": W, "height": H, "artworks": result}, ensure_ascii=False, indent=2))
     print(f"{len(result)}/{len(sel)} built")
 

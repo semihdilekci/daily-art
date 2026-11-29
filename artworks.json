@@ -4,68 +4,664 @@
   "height": 1080,
   "artworks": [
     {
-      "title": "The Red Kerchief",
-      "artist": "Claude Monet",
-      "artist_life": "1840–1926",
-      "date": "c. 1868–73",
-      "medium": "oil on fabric",
-      "culture": "France",
-      "museum": "Cleveland Museum of Art",
-      "url": "https://clevelandart.org/art/1958.39",
-      "story_en": "This painting depicts Monet's first wife, Camille, outside on a snowy day passing by the French doors of their home at Argenteuil. Her face is rendered in a radically bold Impressionist technique of mere daubs of paint quickly applied, just as the snow and trees are defined by broad, broken strokes of pure white and green. Madame Monet’s red cape draws the viewer’s attention beyond the glass of the French doors capturing her glance, a brief moment frozen in time. This painting was very special to Monet and he kept it with him for his entire life.",
+      "title": "Wall painting from the west wall of Room L of the Villa of P. Fannius Synistor at Boscoreale",
+      "artist": "Unknown",
+      "artist_life": "?–?",
+      "date": "ca. 50–40 BCE",
+      "medium": "Fresco",
+      "culture": "Roman",
+      "museum": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/247008",
+      "story_en": "",
       "license": "CC0",
       "movement": [
         {
-          "en": "Impressionism",
-          "tr": "İzlenimcilik"
+          "en": "Roman art",
+          "tr": "antik Roma sanatı"
         }
       ],
-      "wikidata": "Q50772913",
-      "wiki_en": "The Red Cape, also sometimes known as Madame Monet or The Red Kerchief, is an oil-on-canvas snowscape by French impressionist Claude Monet, from c. 1868–1873. The painting depicts Claude Monet's first wife, Camille, dressed in a red cape, passing outside of a window.",
-      "wiki_tr": "Kırmızı Pelerin ya da bilinen diğer ismiyle Madame Monet, Fransız empresyonist ressam Claude Monet'nin y.1868-1873 yılları arasında yaptığı yağlı boya kar manzarası resmidir. Resimde, Claude Monet'nin ilk eşi olan Camille'in kırmızı bir pelerinle bir pencerenin önünden geçişi görülür.",
-      "story_tr": null,
-      "source": "cleveland",
-      "source_id": 135382,
-      "slug": "claude-monet-the-red-kerchief",
-      "image": "images/claude-monet-the-red-kerchief.jpg",
+      "wikidata": "Q29383725",
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "met",
+      "source_id": 247008,
+      "slug": "unknown-wall-painting-from-the-west-wall-of-room-l-of-the-vi",
+      "image": "images/unknown-wall-painting-from-the-west-wall-of-room-l-of-the-vi.jpg",
       "source_px": [
-        2732,
-        3400
-      ]
+        3534,
+        2624
+      ],
+      "tv": {
+        "title": "Boscoreale Villası'ndan Duvar Resmi",
+        "artist": "",
+        "year": "MÖ y. 50–40",
+        "movement": "Roma sanatı",
+        "story": "Vezüv'ün MS 79'daki patlamasıyla küller altında kalan Boscoreale'deki bir Roma villasının ziyafet salonunu süslüyordu. Kırmızı zemin üzerindeki figürler muhtemelen Makedon krallık ailesini anlatan bir resim dizisinin parçası. Kül tabakası, renklerin iki bin yıl boyunca korunmasını sağladı."
+      }
     },
     {
-      "title": "La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851–1930)",
-      "artist": "Vincent van Gogh",
-      "artist_life": "1853–1890",
-      "date": "1889",
+      "title": "The Musicians",
+      "artist": "Caravaggio (Michelangelo Merisi)",
+      "artist_life": "1571–1610",
+      "date": "1597",
       "medium": "Oil on canvas",
-      "culture": "Dutch",
+      "culture": "Italian",
       "museum": "The Metropolitan Museum of Art",
-      "url": "https://www.metmuseum.org/art/collection/search/437984",
+      "url": "https://www.metmuseum.org/art/collection/search/435844",
+      "story_en": "",
+      "license": "CC0",
+      "movement": [
+        {
+          "en": "Baroque",
+          "tr": "barok"
+        }
+      ],
+      "wikidata": "Q655705",
+      "wiki_en": "The Musicians or Concert of Youths is a painting by the Italian Baroque master Michelangelo Merisi da Caravaggio (1571–1610). The work was commissioned by Cardinal Francesco Maria del Monte, who had an avid interest in music. It is one of Caravaggio’s more complex paintings, with four figures that were likely painted from life.",
+      "wiki_tr": null,
+      "source": "met",
+      "source_id": 435844,
+      "slug": "caravaggio-michelangelo-merisi-the-musicians",
+      "image": "images/caravaggio-michelangelo-merisi-the-musicians.jpg",
+      "source_px": [
+        4000,
+        3105
+      ],
+      "tv": {
+        "title": "Müzisyenler",
+        "artist": "Caravaggio (Michelangelo Merisi)",
+        "year": "1597",
+        "movement": "Barok",
+        "story": "Caravaggio bu tabloyu Roma'daki hamisi Kardinal Del Monte için yaptı. Dört genç bir konsere hazırlanıyor; kanatlı olan Aşk tanrısı Eros. Arkadaki, izleyiciye bakan figürün ressamın kendisi olduğu düşünülüyor. Yüzyıllar içinde ciddi hasar gören eser ancak 1983'te restore edildi."
+      }
+    },
+    {
+      "title": "Broken Eggs",
+      "artist": "Jean-Baptiste Greuze",
+      "artist_life": "1725–1805",
+      "date": "1756",
+      "medium": "Oil on canvas",
+      "culture": "French",
+      "museum": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/436579",
+      "story_en": "",
+      "license": "CC0",
+      "movement": [
+        {
+          "en": "academic art",
+          "tr": "Akademizm"
+        }
+      ],
+      "wikidata": "Q19904884",
+      "wiki_en": "Broken Eggs is an oil on canvas painting by French artist Jean-Baptiste Greuze, created in 1756. It is held in the Metropolitan Museum of Art, in New York, which acquired it in 1920.",
+      "wiki_tr": null,
+      "source": "met",
+      "source_id": 436579,
+      "slug": "jean-baptiste-greuze-broken-eggs",
+      "image": "images/jean-baptiste-greuze-broken-eggs.jpg",
+      "source_px": [
+        3919,
+        3045
+      ],
+      "tv": {
+        "title": "Kırık Yumurtalar",
+        "artist": "Jean-Baptiste Greuze",
+        "year": "1756",
+        "movement": "Rokoko",
+        "story": "Greuze, ahlak dersi veren gündelik sahneleriyle ünlüydü. Yerdeki kırık yumurtalar genç kızın kaybettiği masumiyetin simgesi; yaşlı kadın genç adamı suçlarken çocuk yumurtaları düzeltmeye çalışıyor. Tablo Paris Salonu'nda büyük ilgi gördü."
+      }
+    },
+    {
+      "title": "The Abduction of the Sabine Women",
+      "artist": "Nicolas Poussin",
+      "artist_life": "1594–1665",
+      "date": "probably 1633–34",
+      "medium": "Oil on canvas",
+      "culture": "French",
+      "museum": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/437329",
+      "story_en": "",
+      "license": "CC0",
+      "movement": [
+        {
+          "en": "Classicism",
+          "tr": "klasikçilik"
+        }
+      ],
+      "wikidata": "Q19911410",
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "met",
+      "source_id": 437329,
+      "slug": "nicolas-poussin-the-abduction-of-the-sabine-women",
+      "image": "images/nicolas-poussin-the-abduction-of-the-sabine-women.jpg",
+      "source_px": [
+        4000,
+        2973
+      ],
+      "tv": {
+        "title": "Sabin Kadınlarının Kaçırılışı",
+        "artist": "Nicolas Poussin",
+        "year": "y. 1633–34",
+        "movement": "Klasisizm",
+        "story": "Efsaneye göre Roma'nın kurucusu Romulus, şehrine kadın bulmak için komşu Sabinleri bir şenliğe çağırır ve işaret verince Romalılar Sabin kadınlarını kaçırır. Poussin, solda pelerinini kaldırarak işareti veren Romulus'u sakin, sahnenin geri kalanını ise donmuş bir kaos halinde resmetti."
+      }
+    },
+    {
+      "title": "The Afternoon Meal (La Merienda)",
+      "artist": "Luis Meléndez",
+      "artist_life": "1716–1780",
+      "date": "ca. 1772",
+      "medium": "Oil on canvas",
+      "culture": "Spanish",
+      "museum": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/437053",
+      "story_en": "",
+      "license": "CC0",
+      "movement": [
+        {
+          "en": "academic art",
+          "tr": "Akademizm"
+        }
+      ],
+      "wikidata": "Q19911689",
+      "wiki_en": "The Afternoon Meal is a mid-eighteenth-century still life painting by Spanish painter Luis Egidio Meléndez (1716–1780).",
+      "wiki_tr": null,
+      "source": "met",
+      "source_id": 437053,
+      "slug": "luis-melendez-the-afternoon-meal-la-merienda",
+      "image": "images/luis-melendez-the-afternoon-meal-la-merienda.jpg",
+      "source_px": [
+        3807,
+        2625
+      ],
+      "tv": {
+        "title": "İkindi Yemeği (La Merienda)",
+        "artist": "Luis Meléndez",
+        "year": "y. 1772",
+        "movement": "Natürmort",
+        "story": "Luis Meléndez, 18. yüzyıl İspanya'sının en büyük natürmort ressamıydı ama saray ressamı olamadığı için yoksulluk içinde öldü. Burada bir açık hava manzarasının önüne ekmek, armut ve kavun koyuyor; meyvelerin dokusunu neredeyse dokunulabilecek kadar gerçekçi işliyor."
+      }
+    },
+    {
+      "title": "The Adoration of the Shepherds",
+      "artist": "Andrea Mantegna",
+      "artist_life": "1430–1506",
+      "date": "shortly after 1450",
+      "medium": "Tempera on canvas, transferred from wood",
+      "culture": "Italian",
+      "museum": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/436966",
+      "story_en": "",
+      "license": "CC0",
+      "movement": [
+        {
+          "en": "Italian Renaissance",
+          "tr": "İtalyan Rönesansı"
+        },
+        {
+          "en": "Renaissance",
+          "tr": "rönesans"
+        }
+      ],
+      "wikidata": "Q3605556",
+      "wiki_en": "The Adoration of the Shepherds is a painting by the northern Italian Renaissance artist Andrea Mantegna, dated to c. 1450-1451.",
+      "wiki_tr": null,
+      "source": "met",
+      "source_id": 436966,
+      "slug": "andrea-mantegna-the-adoration-of-the-shepherds",
+      "image": "images/andrea-mantegna-the-adoration-of-the-shepherds.jpg",
+      "source_px": [
+        3911,
+        2879
+      ],
+      "tv": {
+        "title": "Çobanların Tapınması",
+        "artist": "Andrea Mantegna",
+        "year": "1450 sonrası",
+        "movement": "Erken Rönesans",
+        "story": "Mantegna bu küçük tabloyu yirmili yaşlarında yaptı. Yeni doğan İsa'ya tapınan Meryem ile yırtık giysili çobanlar, olağanüstü bir ayrıntıyla işlenmiş bir manzaranın önünde duruyor. Keskin çizgiler ve heykel gibi figürler Mantegna'nın antik sanata hayranlığını gösterir."
+      }
+    },
+    {
+      "title": "The Horse Fair",
+      "artist": "Rosa Bonheur",
+      "artist_life": "1822–1899",
+      "date": "1852–55",
+      "medium": "Oil on canvas",
+      "culture": "French",
+      "museum": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/435702",
+      "story_en": "",
+      "license": "CC0",
+      "movement": [
+        {
+          "en": "French Realism",
+          "tr": "Realizm (plastik sanatlar)"
+        }
+      ],
+      "wikidata": "Q40432",
+      "wiki_en": "The Horse Fair is an oil-on-canvas painting by French artist Rosa Bonheur, begun in 1852 and first exhibited at the Paris Salon of 1853. Bonheur added some finishing touches in 1855. The large work measures 96.25 in × 199.5 in.",
+      "wiki_tr": null,
+      "source": "met",
+      "source_id": 435702,
+      "slug": "rosa-bonheur-the-horse-fair",
+      "image": "images/rosa-bonheur-the-horse-fair.jpg",
+      "source_px": [
+        4000,
+        2043
+      ],
+      "tv": {
+        "title": "At Pazarı",
+        "artist": "Rosa Bonheur",
+        "year": "1852–55",
+        "movement": "Realizm",
+        "story": "Rosa Bonheur, Paris'te bir at pazarını gözlemlemek için erkek kıyafeti giymek üzere polisten özel izin aldı. Beş metreyi aşan bu dev tablo, dönemin en ünlü kadın ressamını uluslararası bir yıldıza dönüştürdü. Hareket halindeki atların enerjisi Parthenon frizlerinden ilham alır."
+      }
+    },
+    {
+      "title": "Woman with a Parrot",
+      "artist": "Gustave Courbet",
+      "artist_life": "1819–1877",
+      "date": "1866",
+      "medium": "Oil on canvas",
+      "culture": "French",
+      "museum": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/436002",
+      "story_en": "",
+      "license": "CC0",
+      "movement": [
+        {
+          "en": "French Realism",
+          "tr": "Realizm (plastik sanatlar)"
+        }
+      ],
+      "wikidata": "Q8030760",
+      "wiki_en": "La Femme au perroquet is an oil painting on canvas by French Realist painter Gustave Courbet. It was the first nude by the artist to be accepted by the Paris Salon in 1866 after a previous entry in 1864 was rejected as indecent. It is in the collection of the Metropolitan Museum of Art in New York City.",
+      "wiki_tr": null,
+      "source": "met",
+      "source_id": 436002,
+      "slug": "gustave-courbet-woman-with-a-parrot",
+      "image": "images/gustave-courbet-woman-with-a-parrot.jpg",
+      "source_px": [
+        4000,
+        2691
+      ],
+      "tv": {
+        "title": "Papağanlı Kadın",
+        "artist": "Gustave Courbet",
+        "year": "1866",
+        "movement": "Realizm",
+        "story": "Courbet, mitolojik bahanelere sığınmadan gerçek bir kadını resmettiği çıplaklarıyla akademiyi sarsmıştı. Bu tablo ise 1866 Salonu'na kabul edilen ilk çıplağı oldu. Kadının dağınık saçları ve parmağındaki papağan, sahneye hem şiirsel hem de açıkça dünyevi bir hava katar."
+      }
+    },
+    {
+      "title": "The Love Song",
+      "artist": "Sir Edward Burne-Jones",
+      "artist_life": "1833–1898",
+      "date": "1868–77",
+      "medium": "Oil on canvas",
+      "culture": "British",
+      "museum": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/435826",
+      "story_en": "",
+      "license": "CC0",
+      "movement": [
+        {
+          "en": "academic art",
+          "tr": "Akademizm"
+        }
+      ],
+      "wikidata": "Q19822324",
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "met",
+      "source_id": 435826,
+      "slug": "sir-edward-burne-jones-the-love-song",
+      "image": "images/sir-edward-burne-jones-the-love-song.jpg",
+      "source_px": [
+        4000,
+        2948
+      ],
+      "tv": {
+        "title": "Aşk Şarkısı",
+        "artist": "Sir Edward Burne-Jones",
+        "year": "1868–77",
+        "movement": "Prerafaelitler",
+        "story": "Burne-Jones, eski bir Breton şarkısından ilham alan bu tabloya on yıla yakın emek verdi. Organ çalan kadın, dinleyen şövalye ve gözleri bağlı Aşk figürü rüya gibi bir alacakaranlıkta buluşur. Venedik Rönesansı'nın sıcak renkleri Viktorya dönemi hayal gücüyle birleşir."
+      }
+    },
+    {
+      "title": "Still Life with Apples and a Pot of Primroses",
+      "artist": "Paul Cézanne",
+      "artist_life": "1839–1906",
+      "date": "ca. 1890",
+      "medium": "Oil on canvas",
+      "culture": "French",
+      "museum": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/435882",
       "story_en": "",
       "license": "CC0",
       "movement": [
         {
           "en": "Post-impressionism",
           "tr": "Art izlenimcilik"
-        },
-        {
-          "en": "Expressionism",
-          "tr": "dışavurumculuk"
         }
       ],
-      "wikidata": "Q19911437",
+      "wikidata": "Q19904841",
       "wiki_en": null,
       "wiki_tr": null,
-      "story_tr": null,
       "source": "met",
-      "source_id": 437984,
-      "slug": "vincent-van-gogh-la-berceuse-woman-rocking-a-cradle-augustin",
-      "image": "images/vincent-van-gogh-la-berceuse-woman-rocking-a-cradle-augustin.jpg",
+      "source_id": 435882,
+      "slug": "paul-cezanne-still-life-with-apples-and-a-pot-of-primroses",
+      "image": "images/paul-cezanne-still-life-with-apples-and-a-pot-of-primroses.jpg",
       "source_px": [
-        3177,
-        4000
-      ]
+        3807,
+        3021
+      ],
+      "tv": {
+        "title": "Elmalar ve Çuha Çiçeği Saksısıyla Natürmort",
+        "artist": "Paul Cézanne",
+        "year": "y. 1890",
+        "movement": "Post-Empresyonizm",
+        "story": "Cézanne, 'Bir elmayla Paris'i şaşırtacağım' demişti. Masadaki elmalar ve beyaz örtü, tek bir bakış noktasından değil birkaç açıdan aynı anda görülmüş gibidir. Bu yaklaşım Picasso ve Braque'ın Kübizm'ine giden yolu açtı. Tablo bir zamanlar Monet'nin koleksiyonundaydı."
+      }
+    },
+    {
+      "title": "Boating",
+      "artist": "Edouard Manet",
+      "artist_life": "1832–1883",
+      "date": "1874",
+      "medium": "Oil on canvas",
+      "culture": "French",
+      "museum": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/436947",
+      "story_en": "",
+      "license": "CC0",
+      "movement": [
+        {
+          "en": "realism",
+          "tr": "Realizm (sanat)"
+        },
+        {
+          "en": "Impressionism",
+          "tr": "İzlenimcilik"
+        }
+      ],
+      "wikidata": "Q15290965",
+      "wiki_en": "Boating is an oil-on-canvas painting by French artist Édouard Manet. The painting depicts a man and woman on a sailboat during the summertime. It was painted in the summer of 1874, during which time Manet was staying on his family's property in Gennevilliers. Art historians have suggested that the woman may be Camille Monet, while the man has often been identified as Manet's brother-in-law Rodolphe Leenhoff.",
+      "wiki_tr": null,
+      "source": "met",
+      "source_id": 436947,
+      "slug": "edouard-manet-boating",
+      "image": "images/edouard-manet-boating.jpg",
+      "source_px": [
+        4000,
+        3052
+      ],
+      "tv": {
+        "title": "Kayıkta",
+        "artist": "Edouard Manet",
+        "year": "1874",
+        "movement": "Empresyonizm",
+        "story": "Manet bu sahneyi, Monet ile birlikte Seine kıyısındaki Argenteuil'de geçirdiği yaz boyunca açık havada resmetti. Ufuk çizgisi olmayan, tamamen suyla dolu arka plan ve keskin kırpılmış kompozisyon Japon baskılarının etkisini taşır. Hafta sonu kayık gezileri, modern Paris'in yeni eğlencesiydi."
+      }
+    },
+    {
+      "title": "Young Ladies of the Village",
+      "artist": "Gustave Courbet",
+      "artist_life": "1819–1877",
+      "date": "1851–52",
+      "medium": "Oil on canvas",
+      "culture": "French",
+      "museum": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/438820",
+      "story_en": "",
+      "license": "CC0",
+      "movement": [
+        {
+          "en": "academic art",
+          "tr": "Akademizm"
+        }
+      ],
+      "wikidata": "Q19911495",
+      "wiki_en": "Young Ladies of the Village or The Village Maids is an 1852 oil-on-canvas painting by the French artist Gustave Courbet, now in the Metropolitan Museum of Art, in New York. It is signed bottom left \"G. Courbet\".",
+      "wiki_tr": null,
+      "source": "met",
+      "source_id": 438820,
+      "slug": "gustave-courbet-young-ladies-of-the-village",
+      "image": "images/gustave-courbet-young-ladies-of-the-village.jpg",
+      "source_px": [
+        3811,
+        2847
+      ],
+      "tv": {
+        "title": "Köyün Genç Hanımları",
+        "artist": "Gustave Courbet",
+        "year": "1851–52",
+        "movement": "Realizm",
+        "story": "Courbet'nin üç kız kardeşi, memleketi Ornans yakınlarında bir çoban kıza sadaka veriyor. Taşra burjuvazisini büyük boyutlu bir tabloda resmetmesi, Paris eleştirmenlerince kaba bulundu; tablonun bir hayranı onu Salon'da gördükten sonra satın aldı."
+      }
+    },
+    {
+      "title": "The Third-Class Carriage",
+      "artist": "Honoré Daumier",
+      "artist_life": "1808–1879",
+      "date": "1864",
+      "medium": "Oil on canvas",
+      "culture": "French",
+      "museum": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/436095",
+      "story_en": "",
+      "license": "CC0",
+      "movement": [
+        {
+          "en": "French Realism",
+          "tr": "Realizm (plastik sanatlar)"
+        }
+      ],
+      "wikidata": "Q3228340",
+      "wiki_en": "The Third-Class Carriage is the name of at least three oil paintings by the French painter Honoré Daumier. In a realistic manner, Daumier depicts the poverty and fortitude of working-class travellers in a third-class railway carriage. One oil-on-canvas version, dated to c. 1862–1864 but left unfinished, is in the collection of the Metropolitan Museum of Art in New York, and a similar but completed painting dated to c. 1863–1865 is in the National Gallery of Canada in Ottawa. A third oil-on-panel version, dated to c. 1856–1858, with a different arrangement of the main three figures, is held by the Fine Arts Museums of San Francisco.",
+      "wiki_tr": null,
+      "source": "met",
+      "source_id": 436095,
+      "slug": "honore-daumier-the-third-class-carriage",
+      "image": "images/honore-daumier-the-third-class-carriage.jpg",
+      "source_px": [
+        4000,
+        2915
+      ],
+      "tv": {
+        "title": "Üçüncü Mevki Vagon",
+        "artist": "Honoré Daumier",
+        "year": "y. 1862–64",
+        "movement": "Realizm",
+        "story": "Daumier, sanayi çağı Paris'inin yoksullarını şefkatle gözlemleyen bir karikatürist ve ressamdı. Ön sıradaki yaşlı kadın, emziren anne ve uyuyan çocuk, kalabalık bir tren vagonunda birbirine yabancı insanların sessiz yalnızlığını anlatır."
+      }
+    },
+    {
+      "title": "The Harvesters",
+      "artist": "Pieter Bruegel the Elder",
+      "artist_life": "1525–1569",
+      "date": "1565",
+      "medium": "Oil on oak",
+      "culture": "Netherlandish",
+      "museum": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/435809",
+      "story_en": "",
+      "license": "CC0",
+      "movement": [
+        {
+          "en": "Northern Renaissance",
+          "tr": "Kuzey Rönesansı"
+        }
+      ],
+      "wikidata": "Q776175",
+      "wiki_en": "The Harvesters is an oil painting on wood completed by the Netherlandish Renaissance artist Pieter Bruegel the Elder in 1565. It depicts the harvest time set in a landscape, in the months of July and August or late summer. Nicolaes Jonghelinck, a merchant banker and art collector from Antwerp, commissioned this painting as part of a cycle of six paintings depicting various seasonal transitions during the year.",
+      "wiki_tr": "Hasat Zamanı, Hollandalı ressam Pieter Bruegel'in 1565 yılında tamamladığı ahşap pano üzerine yağlı boya tablosudur. New York Metropolitan Müzesinde sergilenen eser, Bruegel'in yılın farklı dönemlerinin konu edindiği altılı serisinin günümüze kalan beş yapıtından, sonbahar başlangıcının tasvir edildiği yapıtıdır. Bu serinin Avrupa kıtası dışında bulunan tek parçasıdır. Diğer dört eserden Kasvetli Gün, Sürünün Geri Dönüşü ve Karda Avcılar, Viyana Sanat Tarihi Müzesinde, Saman Hasadı ise Prag'da Lobkowicz Collections'da bulunmaktadır.",
+      "source": "met",
+      "source_id": 435809,
+      "slug": "pieter-bruegel-the-elder-the-harvesters",
+      "image": "images/pieter-bruegel-the-elder-the-harvesters.jpg",
+      "source_px": [
+        3811,
+        2809
+      ],
+      "tv": {
+        "title": "Hasatçılar",
+        "artist": "Pieter Bruegel the Elder",
+        "year": "1565",
+        "movement": "Kuzey Rönesansı",
+        "story": "Bruegel, yılın mevsimlerini anlatan altı tabloluk bir dizi yaptı; bu, yaz sonunu temsil eden ve bugün beşi ayakta kalan diziden biri. Altın sarısı buğday tarlasında köylüler biçiyor, armut ağacının altında öğle yemeği yiyor ve uyukluyor. Batı sanatındaki ilk modern manzaralardan sayılır."
+      }
+    },
+    {
+      "title": "The Card Players",
+      "artist": "Paul Cézanne",
+      "artist_life": "1839–1906",
+      "date": "1890–92",
+      "medium": "Oil on canvas",
+      "culture": "French",
+      "museum": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/435868",
+      "story_en": "",
+      "license": "CC0",
+      "movement": [
+        {
+          "en": "Post-impressionism",
+          "tr": "Art izlenimcilik"
+        }
+      ],
+      "wikidata": "Q19911459",
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "met",
+      "source_id": 435868,
+      "slug": "paul-cezanne-the-card-players",
+      "image": "images/paul-cezanne-the-card-players.jpg",
+      "source_px": [
+        3909,
+        3112
+      ],
+      "tv": {
+        "title": "Kart Oyuncuları",
+        "artist": "Paul Cézanne",
+        "year": "1890–92",
+        "movement": "Post-Empresyonizm",
+        "story": "Cézanne, Aix-en-Provence'taki çiftlik işçilerini kart oynarken beş farklı tabloda resmetti. Oyuncular tek kelime etmeden, tamamen oyuna gömülmüş. Dizinin bir başka versiyonu 2011'de 250 milyon dolarla o güne kadar satılan en pahalı tablo oldu."
+      }
+    },
+    {
+      "title": "The Death of Socrates",
+      "artist": "Jacques Louis David",
+      "artist_life": "1748–1825",
+      "date": "1787",
+      "medium": "Oil on canvas",
+      "culture": "French",
+      "museum": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/436105",
+      "story_en": "",
+      "license": "CC0",
+      "movement": [
+        {
+          "en": "Neoclassical painting",
+          "tr": null
+        },
+        {
+          "en": "academic art",
+          "tr": "Akademizm"
+        }
+      ],
+      "wikidata": "Q1752990",
+      "wiki_en": "The Death of Socrates is an oil on canvas painted by French painter Jacques-Louis David in 1787. The painting was part of the neoclassical style, popular in the 1780s, that depicted subjects from the Classical age, in this case the story of the execution of Socrates as told by Plato in his Phaedo. In this story, Socrates has been convicted of corrupting the youth of Athens and introducing strange gods, and has been sentenced to die by drinking poison hemlock. Socrates uses his death as a final lesson for his pupils rather than fleeing when the opportunity arises, and faces it calmly. The Phaedo depicts the death of Socrates and is also Plato's fourth and last dialogue to detail the philosopher's final days, which is also detailed in Euthyphro, Apology, and Crito.",
+      "wiki_tr": "Sokrates'in Ölümü, Fransız ressam Jacques-Louis David'in 1787 yılında yaptığı bir yağlı boya tablodur. Bazı Atinalılara karşı düşüncelerini ifade etmesi ve gençlerin ahlakını bozma suçlamaları sonucunda baldıran zehri içirilerek ölüme mahkûm edilen Yunan filozof Sokrates'in ölüm sahnesini temsil eder. Tablo aynı zamanda yatağın ucunda keder içinde oturan Platon'u ve Sokrates'in dizini kavrayan kişi olarak ise Kriton'u tasvir eder. Sokrates sürgüne gitme seçeneğine sahiptir ya da baldıran zehri içerek ölüme mahkûm edilecektir. Sokrates ölümü seçmiştir. Bu tabloda, kırmızı elbiseli bir öğrencisi baldıran zehrinin bulunduğu kupayı kendinden emin olan Sokrates'e uzatır. Sokrates'in göğü işaret eden eli, onun tanrılara duyduğu derin saygıyı ve ölümüne karşı korkusuz duruşunu gösterir.",
+      "source": "met",
+      "source_id": 436105,
+      "slug": "jacques-louis-david-the-death-of-socrates",
+      "image": "images/jacques-louis-david-the-death-of-socrates.jpg",
+      "source_px": [
+        4000,
+        2663
+      ],
+      "tv": {
+        "title": "Sokrates'in Ölümü",
+        "artist": "Jacques Louis David",
+        "year": "1787",
+        "movement": "Neoklasisizm",
+        "story": "Atina mahkemesi Sokrates'i gençleri yoldan çıkarmakla suçlayıp ölüme mahkûm eder. David, filozofu baldıran zehrini almak için uzanırken bile öğrencilerine ruhun ölümsüzlüğünü anlatırken resmeder. Devrimden iki yıl önce yapılan tablo, ilkeler uğruna ölmenin simgesi oldu."
+      }
+    },
+    {
+      "title": "Trees and Houses Near the Jas de Bouffan",
+      "artist": "Paul Cézanne",
+      "artist_life": "1839–1906",
+      "date": "1885–86",
+      "medium": "Oil on canvas",
+      "culture": "French",
+      "museum": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/459092",
+      "story_en": "",
+      "license": "CC0",
+      "movement": [
+        {
+          "en": "Post-impressionism",
+          "tr": "Art izlenimcilik"
+        }
+      ],
+      "wikidata": "Q20183245",
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "met",
+      "source_id": 459092,
+      "slug": "paul-cezanne-trees-and-houses-near-the-jas-de-bouffan",
+      "image": "images/paul-cezanne-trees-and-houses-near-the-jas-de-bouffan.jpg",
+      "source_px": [
+        4000,
+        3006
+      ],
+      "tv": {
+        "title": "Jas de Bouffan Yakınında Ağaçlar ve Evler",
+        "artist": "Paul Cézanne",
+        "year": "1885–86",
+        "movement": "Post-Empresyonizm",
+        "story": "Jas de Bouffan, Cézanne'ın babasının Aix-en-Provence'taki malikânesiydi ve ressam kırk yıl boyunca burayı defalarca resmetti. Çıplak kış ağaçlarının dalları, arkadaki evlerin geometrik hacimleriyle örülür. Fırça darbelerinin düzenli yönü Cézanne'ın 'yapısal' üslubunun tipik örneğidir."
+      }
+    },
+    {
+      "title": "Clothing the Naked",
+      "artist": "Michiel Sweerts",
+      "artist_life": "1618–1664",
+      "date": "ca. 1661",
+      "medium": "Oil on canvas",
+      "culture": "Flemish",
+      "museum": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/437769",
+      "story_en": "",
+      "license": "CC0",
+      "movement": [
+        {
+          "en": "Baroque",
+          "tr": "barok"
+        }
+      ],
+      "wikidata": "Q20167131",
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "met",
+      "source_id": 437769,
+      "slug": "michiel-sweerts-clothing-the-naked",
+      "image": "images/michiel-sweerts-clothing-the-naked.jpg",
+      "source_px": [
+        4000,
+        2937
+      ],
+      "tv": {
+        "title": "Çıplakları Giydirmek",
+        "artist": "Michiel Sweerts",
+        "year": "y. 1661",
+        "movement": "Barok",
+        "story": "Sweerts, İncil'deki yedi merhamet eyleminden biri olan 'çıplakları giydirmek'i bir Roma sokağında, gündelik bir sahne olarak resmetti. Yardım eden adamın sakin yüzü ile yarı çıplak dilencinin tedirgin bakışı arasındaki sessiz an, sahneye derin bir insanlık katar."
+      }
     },
     {
       "title": "Wheat Field with Cypresses",
@@ -88,10 +684,9 @@
           "tr": "dışavurumculuk"
         }
       ],
-      "wikidata": "Q2271805",
-      "wiki_en": "A Wheatfield with Cypresses is the title of three similar 1889 oil paintings by Vincent van Gogh, as part of his Wheat Fields series. All were exhibited at the Saint-Paul-de-Mausole mental asylum in Saint-Rémy near Arles, France, where Van Gogh was voluntarily a patient from May 1889 to May 1890. The works were inspired by the view from the window at the asylum towards the Alpilles mountains.",
+      "wikidata": "Q18689458",
+      "wiki_en": null,
       "wiki_tr": null,
-      "story_tr": null,
       "source": "met",
       "source_id": 436535,
       "slug": "vincent-van-gogh-wheat-field-with-cypresses",
@@ -99,71 +694,727 @@
       "source_px": [
         4000,
         3184
-      ]
+      ],
+      "tv": {
+        "title": "Selviler ve Buğday Tarlası",
+        "artist": "Vincent van Gogh",
+        "year": "1889",
+        "movement": "Post-Empresyonizm",
+        "story": "Van Gogh bu tabloyu Saint-Rémy'deki akıl hastanesinde kaldığı yaz yaptı. Selvileri 'Mısır dikilitaşları kadar güzel' bulduğunu kardeşi Theo'ya yazmıştı. Dalgalanan bulutlar, rüzgârda eğilen buğdaylar ve alevi andıran selvi, onun en sevdiği yaz kompozisyonlarından biriydi."
+      }
     },
     {
-      "title": "The Abduction of the Sabine Women",
-      "artist": "Nicolas Poussin",
-      "artist_life": "1594–1665",
-      "date": "probably 1633–34",
-      "medium": "Oil on canvas",
-      "culture": "French",
+      "title": "The Demon Hiranyaksha Departs the Demon Palace: Folio from a Bhagavata Purana Series",
+      "artist": "Unknown",
+      "artist_life": "?–?",
+      "date": "ca. 1740",
+      "medium": "Opaque watercolor, ink and gold on paper",
+      "culture": "Northern India, Guler, Himachal Pradesh",
       "museum": "The Metropolitan Museum of Art",
-      "url": "https://www.metmuseum.org/art/collection/search/437329",
+      "url": "https://www.metmuseum.org/art/collection/search/64893",
       "story_en": "",
       "license": "CC0",
-      "movement": [
-        {
-          "en": "Classicism",
-          "tr": "klasikçilik"
-        }
-      ],
-      "wikidata": "Q19911410",
+      "movement": [],
+      "wikidata": "Q78717240",
       "wiki_en": null,
       "wiki_tr": null,
-      "story_tr": null,
       "source": "met",
-      "source_id": 437329,
-      "slug": "nicolas-poussin-the-abduction-of-the-sabine-women",
-      "image": "images/nicolas-poussin-the-abduction-of-the-sabine-women.jpg",
+      "source_id": 64893,
+      "slug": "unknown-the-demon-hiranyaksha-departs-the-demon-palace-folio",
+      "image": "images/unknown-the-demon-hiranyaksha-departs-the-demon-palace-folio.jpg",
       "source_px": [
-        4000,
-        2973
-      ]
+        3876,
+        2613
+      ],
+      "tv": {
+        "title": "İblis Hiranyakşa İblis Sarayından Ayrılıyor",
+        "artist": "",
+        "year": "y. 1740",
+        "movement": "Hint minyatürü (Pahari)",
+        "story": "Hindu mitolojisinde güçlü iblis Hiranyakşa dünyayı kozmik okyanusun dibine sürükler; Vişnu yaban domuzu avatarı Varaha olarak onu yener. Bu sayfa, Kuzey Hindistan dağ krallıklarında hazırlanmış resimli bir el yazmasından. Canlı renkler ve düz zemin Pahari ekolünün imzasıdır."
+      }
     },
     {
-      "title": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)",
-      "artist": "Katsushika Hokusai",
-      "artist_life": "1760–1849",
-      "date": "ca. 1830–32",
-      "medium": "Woodblock print; ink and color on paper",
+      "title": "The Thirty-Six Poetic Immortals",
+      "artist": "Studio of Kano Takanobu",
+      "artist_life": "1571–1618",
+      "date": "early 17th century",
+      "medium": "Pair of six-panel folding screens; ink, color, gold, and silver on paper",
       "culture": "Japan",
       "museum": "The Metropolitan Museum of Art",
-      "url": "https://www.metmuseum.org/art/collection/search/45434",
+      "url": "https://www.metmuseum.org/art/collection/search/910555",
       "story_en": "",
       "license": "CC0",
-      "movement": [
-        {
-          "en": "Japonisme",
-          "tr": "Japonizm"
-        },
-        {
-          "en": "Kasei culture",
-          "tr": null
-        }
-      ],
-      "wikidata": "Q252485",
-      "wiki_en": "The Great Wave off Kanagawa  is a woodblock print by the Japanese ukiyo-e artist Hokusai (1760–1849), created in late 1831 during the Edo period of Japanese history. The print depicts three boats moving through a storm-tossed sea, with a large, cresting wave forming a spiral in the centre over the boats and Mount Fuji in the background.",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
       "wiki_tr": null,
-      "story_tr": null,
       "source": "met",
-      "source_id": 45434,
-      "slug": "katsushika-hokusai-under-the-wave-off-kanagawa-kanagawa-oki-",
-      "image": "images/katsushika-hokusai-under-the-wave-off-kanagawa-kanagawa-oki-.jpg",
+      "source_id": 910555,
+      "slug": "studio-of-kano-takanobu-the-thirty-six-poetic-immortals",
+      "image": "images/studio-of-kano-takanobu-the-thirty-six-poetic-immortals.jpg",
       "source_px": [
-        3859,
-        2594
-      ]
+        4000,
+        2216
+      ],
+      "tv": {
+        "title": "Otuz Altı Ölümsüz Şair",
+        "artist": "Studio of Kano Takanobu",
+        "year": "17. yüzyıl başı",
+        "movement": "Kanō okulu",
+        "story": "Japonya'da Heian döneminin otuz altı büyük şairi, saraylarda ve tapınaklarda sıkça resmedilen bir konuydu. Kanō Takanobu atölyesi şairleri altın yaldızlı bir zemin üzerinde, her birini kendi şiirini düşünürken gösterir. Kanō okulu, üç yüz yıl boyunca Japon sarayının resmi ressamlığını yaptı."
+      }
+    },
+    {
+      "title": "Stag at Sharkey's",
+      "artist": "George Bellows",
+      "artist_life": "1882–1925",
+      "date": "1909",
+      "medium": "oil on canvas",
+      "culture": "United States",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1922.1133",
+      "story_en": "Bellows was no stranger to Sharkey’s Athletic Club, a raucous saloon with a backroom boxing ring, located near his studio. Founded by Tom “Sailor” Sharkey, an ex-fighter who had also served in the US Navy, the club attracted men seeking to watch or participate in matches. Because public boxing was illegal in New York at the time, a private event had to be arranged in order for a bout to take place. Participation was usually limited to members of a particular club, but whenever an outsider competed, he was given temporary membership and known as a “stag.” Although boxing had its share of detractors who considered it uncouth at best or barbaric at worst, its proponents—among them President Theodore Roosevelt—regarded it a healthy manifestation of manliness. Around the time Bellows painted <em>Stag at Sharkey’s, </em>boxing was moving from a predominantly working-class enterprise to one with greater genteel appeal. For some contemporaries, boxing was a powerful analogy for the notion that only the strongest and fittest would flourish in modern society. George Bellows was raised in Columbus, Ohio, and attended Ohio State University where he played baseball and basketball.",
+      "license": "CC0",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "cleveland",
+      "source_id": 92937,
+      "slug": "george-bellows-stag-at-sharkey-s",
+      "image": "images/george-bellows-stag-at-sharkey-s.jpg",
+      "source_px": [
+        3400,
+        2542
+      ],
+      "tv": {
+        "title": "Sharkey'nin Kulübünde Boks",
+        "artist": "George Bellows",
+        "year": "1909",
+        "movement": "Ashcan okulu",
+        "story": "O yıllarda New York'ta profesyonel boks yasaktı; maçlar bu yüzden 'özel kulüplerde', üyelere gösteriliyormuş gibi yapılırdı. Bellows, stüdyosunun karşısındaki Sharkey's salonunda izlediği maçları hafızasından resmetti. İç içe geçmiş iki boksörün çiğ enerjisi Amerikan realizminin simgelerinden oldu."
+      }
+    },
+    {
+      "title": "The Biglin Brothers Turning the Stake",
+      "artist": "Thomas Eakins",
+      "artist_life": "1844–1916",
+      "date": "1873",
+      "medium": "oil on canvas",
+      "culture": "United States",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1927.1984",
+      "story_en": "Eakins's painting celebrates athletic teamwork while commemorating an actual event, a famous rowing race that took place on the Schuylkill River in Philadelphia during May 1872. Throngs of spectators line the riverbank and watch as Barney and John Biglin negotiate the tricky turn around a stake marking the halfway point in the contest. Their competitors, seen in the middle distance at the right, lag behind. The Biglin brothers won the race, cementing their status as the most celebrated oarsmen of the era. Trained in the United States and France, Eakins spent almost his entire artistic career in his hometown of Philadelphia. He is renowned for the unsentimental realism in his paintings, whose compositions he developed through painstakingly prepared figure and perspective drawings. Rowing was among the most popular spectator sports in the U.S. during the 1870s.",
+      "license": "CC0",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "cleveland",
+      "source_id": 151904,
+      "slug": "thomas-eakins-the-biglin-brothers-turning-the-stake",
+      "image": "images/thomas-eakins-the-biglin-brothers-turning-the-stake.jpg",
+      "source_px": [
+        3400,
+        2247
+      ],
+      "tv": {
+        "title": "Biglin Kardeşler Dönüş Şamandırasında",
+        "artist": "Thomas Eakins",
+        "year": "1873",
+        "movement": "Amerikan realizmi",
+        "story": "Eakins, Philadelphia'daki Schuylkill Nehri'nde 1872'de yapılan ünlü bir kürek yarışını resmetti. Biglin kardeşler dönüş noktasına yaklaşıyor; kırmızı bandanalı ön kürekçi, sahnenin hemen önündeki rakip tekneye işaret veriyor. Eakins perspektifi mühendis titizliğiyle önceden çizerek kurdu."
+      }
+    },
+    {
+      "title": "The Race Track (Death on a Pale Horse)",
+      "artist": "Albert Pinkham Ryder",
+      "artist_life": "1847–1917",
+      "date": "c. 1896–1908",
+      "medium": "oil on canvas",
+      "culture": "United States",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1928.8",
+      "story_en": "Ryder’s subject was inspired by a horse race that took place in New York during 1888. One of the artist’s friends wagered $500 on the race and then died by suicide after the horse lost. Medieval symbolism infuses the composition: death appears as a skeleton on horseback holding a scythe with which it cuts down the living, while a snake—a sign of temptation and evil—slithers in the foreground. An intense man, Ryder worked on the painting for several years and was deeply reluctant to part with it. Counterclockwise horse racing in the United States was not standardized until the 1920s.",
+      "license": "CC0",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "cleveland",
+      "source_id": 110180,
+      "slug": "albert-pinkham-ryder-the-race-track-death-on-a-pale-horse",
+      "image": "images/albert-pinkham-ryder-the-race-track-death-on-a-pale-horse.jpg",
+      "source_px": [
+        3400,
+        2685
+      ],
+      "tv": {
+        "title": "At Yarışı (Solgun Atlı Ölüm)",
+        "artist": "Albert Pinkham Ryder",
+        "year": "y. 1896–1908",
+        "movement": "Amerikan sembolizmi",
+        "story": "Ryder'ın garson bir arkadaşı, 1888'deki bir at yarışına tüm birikimini yatırdı, kaybedince de canına kıydı. Ryder bu trajediyi, boş bir yarış pistinde tırpanıyla dörtnala koşan bir Ölüm figürüyle anlattı. Yıllarca üzerinde çalıştığı tablo, ona ait en karanlık imgelerden biridir."
+      }
+    },
+    {
+      "title": "Twilight in the Wilderness",
+      "artist": "Frederic Edwin Church",
+      "artist_life": "1826–1900",
+      "date": "1860",
+      "medium": "oil on canvas",
+      "culture": "United States",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1965.233",
+      "story_en": "In his New York studio, Church painted this spectacular view of a blazing sunset over wilderness near Mount Katahdin in Maine, which he had sketched during a visit nearly two years earlier. Although Church often extolled the grandeur of American landscape in his work, this painting appears to have additional overtones. Created on the eve of the Civil War, the painting's subject can be interpreted as symbolically evoking the coming conflagration. Church's considerable technical skills and clever showmanship contributed to his fame as the premier artist of his generation. Rather than debut this painting in an annual exhibition with works by other artists as was the custom, Church instead exhibited it by itself at a prestigious art gallery. Coaxed by advance publicity and highly favorable press reviews, several hundred spectators flocked to admire it during its seven-week run. An image of this painting has a cameo in the Harrison Ford film <em>Clear and Present Danger</em>.",
+      "license": "CC0",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "cleveland",
+      "source_id": 141639,
+      "slug": "frederic-edwin-church-twilight-in-the-wilderness",
+      "image": "images/frederic-edwin-church-twilight-in-the-wilderness.jpg",
+      "source_px": [
+        3400,
+        2123
+      ],
+      "tv": {
+        "title": "Vahşi Doğada Alacakaranlık",
+        "artist": "Frederic Edwin Church",
+        "year": "1860",
+        "movement": "Hudson Nehri Okulu",
+        "story": "Church, Maine'deki Katahdin Dağı yakınlarında yaptığı eskizlerden yola çıkarak bu alev alev günbatımını New York'taki stüdyosunda resmetti. Tablo, Amerikan İç Savaşı'nın arifesinde yapıldı; kan kırmızısı gökyüzü, çoğu kişi tarafından yaklaşan felaketin habercisi olarak okundu."
+      }
+    },
+    {
+      "title": "Cupid and Psyche",
+      "artist": "Jacques-Louis David",
+      "artist_life": "1748–1825",
+      "date": "1817",
+      "medium": "oil on canvas",
+      "culture": "France",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1962.37",
+      "story_en": "David used the story of Cupid and Psyche to explore the conflict between idealized love and physical reality. Cupid, lover of the beautiful mortal Psyche, visited her nightly on the condition that she not know his identity. Cupid was usually depicted as an ideal adolescent, but here David presents him as an ungainly teenager smirking at his sexual conquest. David took inspiration from a number of ancient texts, including an obscure, recently published Greek poem by Moschus that describes Cupid as a mean-spirited brat with flashing eyes and curly hair. Jacques-Louis David included two butterflies in this painting: one above the slumbering Psyche and the other on the base of the couple's bed frame.",
+      "license": "CC0",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "cleveland",
+      "source_id": 138464,
+      "slug": "jacques-louis-david-cupid-and-psyche",
+      "image": "images/jacques-louis-david-cupid-and-psyche.jpg",
+      "source_px": [
+        3400,
+        2574
+      ],
+      "tv": {
+        "title": "Aşk ve Psykhe",
+        "artist": "Jacques-Louis David",
+        "year": "1817",
+        "movement": "Neoklasisizm",
+        "story": "Mitolojide Aşk tanrısı Eros, ölümlü Psykhe'yi her gece karanlıkta ziyaret eder ve sabah olmadan kaçar. David, Brüksel'deki sürgününde yaptığı bu tabloda Eros'u idealize edilmiş bir tanrı yerine sırıtan, sıradan bir genç olarak resmetti. Bu cesur tercih dönemin eleştirmenlerini çok rahatsız etti."
+      }
+    },
+    {
+      "title": "Hunting near Hartenfels Castle",
+      "artist": "Lucas Cranach the Elder",
+      "artist_life": "1472–1553",
+      "date": "1540",
+      "medium": "oil, originally on wood, transferred to masonite",
+      "culture": "Germany",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1958.425",
+      "story_en": "The Protestant rulers of Saxony commissioned this animated hunt scene, set near their residence seen in the background, Hartenfels Castle (in eastern Germany). John Frederick the Magnanimous, in the bottom left corner, wears dark green hunting attire; he spans his crossbow and waits for his courtiers and dogs to chase a stag across the river. His wife, the Electress Sibylle, stands at right, poised to take the first ceremonial shot. The prince electors of Saxony were passionate practitioners of hunting with dogs—elaborate, highly rehearsed occasions, coordinated by the use of signals from hunting horns. Cranach dated this work and his signature is the winged snake at lower right. 1577 in the right corner is an inventory number. Humans, dogs, and deer make up most of the creatures in this busy scene—but not all of them! Look closely at the background to spot a bear and three boars.",
+      "license": "CC0",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "cleveland",
+      "source_id": 135428,
+      "slug": "lucas-cranach-the-elder-hunting-near-hartenfels-castle",
+      "image": "images/lucas-cranach-the-elder-hunting-near-hartenfels-castle.jpg",
+      "source_px": [
+        3400,
+        2332
+      ],
+      "tv": {
+        "title": "Hartenfels Şatosu Yakınında Av",
+        "artist": "Lucas Cranach the Elder",
+        "year": "1540",
+        "movement": "Alman Rönesansı",
+        "story": "Saksonya'nın Protestan hükümdarları, Torgau'daki saraylarının yakınında düzenlenen bu av sahnesini Cranach'a sipariş etti. Prensler tatar yaylarıyla nehre sürülen geyikleri bekliyor; sağdaki yaşlı adam İmparator Charles V. Arka planda Hartenfels Şatosu yükseliyor."
+      }
+    },
+    {
+      "title": "The Holy Family on the Steps",
+      "artist": "Nicolas Poussin",
+      "artist_life": "1594–1665",
+      "date": "1648",
+      "medium": "oil on canvas",
+      "culture": "France",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1981.18",
+      "story_en": "This deceptively simple composition represents a complex meditation on the Holy Family’s role in the redemption of humanity. At the center, Mary presents the Christ child to the world. At the left, Saint Elizabeth leans forward to foretell his eventual death, while her son, Saint John the Baptist, offers Jesus an apple, signifying humanity’s fall from grace in the Garden of Eden. At the right, Saint Joseph holds a compass, a sign of his occupation as a carpenter and also symbolic of God the Father. Poussin developed his composition meticulously and deliberately, using clear primary colors, simple forms, and a geometric organization to express the central importance of the Holy Family in Christian belief. Poussin placed small wax models in a box pierced with holes to study lighting effects.",
+      "license": "CC0",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "cleveland",
+      "source_id": 150389,
+      "slug": "nicolas-poussin-the-holy-family-on-the-steps",
+      "image": "images/nicolas-poussin-the-holy-family-on-the-steps.jpg",
+      "source_px": [
+        3400,
+        2333
+      ],
+      "tv": {
+        "title": "Merdivenlerdeki Kutsal Aile",
+        "artist": "Nicolas Poussin",
+        "year": "1648",
+        "movement": "Klasisizm",
+        "story": "Poussin, basit görünen bu kompozisyonu geometrik bir titizlikle kurdu: figürler bir piramit oluşturuyor, basamaklar ise cennete yükselişi simgeliyor. Ortada Meryem, bebek İsa'yı küçük Yahya'ya uzatıyor. Tablo, düşünceyle resim yapmanın Fransız klasisizmindeki doruk örneklerinden biridir."
+      }
+    },
+    {
+      "title": "The Burning of the Houses of Lords and Commons, 16 October 1834",
+      "artist": "Joseph Mallord William Turner",
+      "artist_life": "1775–1851",
+      "date": "1835",
+      "medium": "oil on canvas",
+      "culture": "England, 19th century",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1942.647",
+      "story_en": "Fire consumed London’s famous Houses of Parliament on the night of October 16, 1834, and people gathered along the banks of the river Thames to gaze in awe at the horrifying spectacle. Initially, a low tide made it difficult to pump water to land and hampered steamers towing firefighting equipment along the river. The blaze burned uncontrollably for hours.<br><br>J. M. W. Turner records the struggle as the boats in the lower-right corner head toward the flames. Although Turner based the painting on an actual event, he magnified the height of the flames, using the disaster as the starting point to express man’s helplessness when confronted with the destructive powers of nature. Brilliant swathes of color and variable atmospheric effects border on abstraction. Turner painted two versions of this event. Cleveland's painting views the fire downriver, from the southeast bank of the Thames, while the second version at the Philadelphia Museum of Art views the fire from directly across Westminster Bridge.",
+      "license": "CC0",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "cleveland",
+      "source_id": 122351,
+      "slug": "joseph-mallord-william-turner-the-burning-of-the-houses-of-l",
+      "image": "images/joseph-mallord-william-turner-the-burning-of-the-houses-of-l.jpg",
+      "source_px": [
+        3400,
+        2525
+      ],
+      "tv": {
+        "title": "Lordlar ve Avam Kamarası'nın Yanışı",
+        "artist": "Joseph Mallord William Turner",
+        "year": "1835",
+        "movement": "Romantizm",
+        "story": "16 Ekim 1834 gecesi Londra'daki Parlamento binası yandı ve binlerce kişi Thames kıyısında yangını izledi. Turner da onların arasındaydı ve yerinde eskizler yaptı. Gökyüzüne yükselen alevler ve sudaki yansımalar, ışığın ressamı Turner'ın en dramatik sahnelerinden biridir."
+      }
+    },
+    {
+      "title": "The Large Plane Trees (Road Menders at Saint-Rémy)",
+      "artist": "Vincent van Gogh",
+      "artist_life": "1853–1890",
+      "date": "1889",
+      "medium": "oil on fabric",
+      "culture": "Netherlands",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1947.209",
+      "story_en": "Like <em>Two Poplars in the Alpilles near Saint-Rémy</em> (on view nearby), Vincent van Gogh painted this autumnal landscape while living in a psychiatric hospital near Saint-Rémy in southern France where he was treated for severe depression. Understanding that painting from nature eased his symptoms, Van Gogh’s physician permitted the artist to paint landscapes outside. Van Gogh described this painting in a letter to his brother Theo: “The last study I did is a view of the village, where they were at work under some enormous plane trees—repairing the pavements. . . . There are heaps of sand, stones, and the gigantic trunks—the leaves yellowing and here and there you can get a glimpse of a house front and small figures.” Van Gogh sometimes created what he called \"repetitions,\" in which he painted the same subject and composition again. This painting has a repetition, currently in the Phillips Collection in Washington, DC. Conservation research has shown that the Cleveland painting is the first version.",
+      "license": "CC0",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "cleveland",
+      "source_id": 125249,
+      "slug": "vincent-van-gogh-the-large-plane-trees-road-menders-at-saint",
+      "image": "images/vincent-van-gogh-the-large-plane-trees-road-menders-at-saint.jpg",
+      "source_px": [
+        3400,
+        2713
+      ],
+      "tv": {
+        "title": "Büyük Çınarlar (Saint-Rémy'de Yol İşçileri)",
+        "artist": "Vincent van Gogh",
+        "year": "1889",
+        "movement": "Post-Empresyonizm",
+        "story": "Van Gogh bu sonbahar manzarasını Saint-Rémy'deki akıl hastanesinde kalırken, kasabanın ana caddesinde gördüğü yol onarımından esinlenerek yaptı. Dev çınar gövdeleri, kıvrılan dallar ve sarı yapraklar, hastalığına rağmen ne kadar canlı bir enerjiyle çalıştığını gösterir."
+      }
+    },
+    {
+      "title": "Water Lilies (Agapanthus)",
+      "artist": "Claude Monet",
+      "artist_life": "1840–1926",
+      "date": "c. 1915–26",
+      "medium": "oil on canvas",
+      "culture": "France, late 19th century-early 20th century",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1960.81",
+      "story_en": "A skilled horticulturalist as well as an artist, Claude Monet spent the last 30 years of his life painting the private garden he designed and helped cultivate at his home in Giverny in northern France. The resultant canvases are notable for their varied motifs, formats, and sizes. Monumental in scale, this rendering of his water lily pond focuses on the momentary effects of sunlight as it both penetrates and reflects off its shimmering surface. By zeroing in on the water and omitting its horizon and surrounding banks, Monet infers a limitless expanse—a perception amplified by the painting’s vast horizontal format that fills the viewer’s field of vision. Water lilies were a recurring theme in Monet's work; he painted around 250 water lily compositions.",
+      "license": "CC0",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "cleveland",
+      "source_id": 136510,
+      "slug": "claude-monet-water-lilies-agapanthus",
+      "image": "images/claude-monet-water-lilies-agapanthus.jpg",
+      "source_px": [
+        3400,
+        1581
+      ],
+      "tv": {
+        "title": "Nilüferler (Agapantus)",
+        "artist": "Claude Monet",
+        "year": "y. 1915–26",
+        "movement": "Empresyonizm",
+        "story": "Monet hayatının son otuz yılını Giverny'de kendi tasarladığı bahçeyi ve nilüfer havuzunu resmederek geçirdi. Bu dev pano, Paris'teki Orangerie Müzesi için hazırlanan büyük nilüfer serisinin bir parçası. Ufuk çizgisi yok; izleyici suyun ve gökyüzü yansımalarının içine düşer gibi olur."
+      }
+    },
+    {
+      "title": "La Cervara, the Roman Campagna",
+      "artist": "Jean Baptiste Camille Corot",
+      "artist_life": "1796–1875",
+      "date": "c. 1830–31",
+      "medium": "oil on fabric",
+      "culture": "France",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1963.91",
+      "story_en": "Corot based his large oil painting on drawings and oil sketches made outdoors. Attracted to the beauty of the Italian countryside, he often sketched around Rome, where he lived from 1825 to 1828. This painting's highly structured composition, based on forms moving into the distance along a series of diagonals, is characteristic of Corot's early style and recalls the classical landscapes of 17th-century painter Nicholas Poussin. In 1845, the French poet Charles Baudelaire proclaimed Corot the leading painter of the modern landscape.",
+      "license": "CC0",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "cleveland",
+      "source_id": 140078,
+      "slug": "jean-baptiste-camille-corot-la-cervara-the-roman-campagna",
+      "image": "images/jean-baptiste-camille-corot-la-cervara-the-roman-campagna.jpg",
+      "source_px": [
+        3400,
+        2438
+      ],
+      "tv": {
+        "title": "La Cervara, Roma Kırları",
+        "artist": "Jean Baptiste Camille Corot",
+        "year": "y. 1830–31",
+        "movement": "Barbizon okulu",
+        "story": "Corot, gençliğinde İtalya'da geçirdiği yıllarda Roma çevresindeki kırları açık havada eskizledi. Bu büyük tabloyu Paris'e döndükten sonra, o eskizlerden yola çıkarak yaptı. Altın ışık ve sakin pastoral hava, Corot'yu Empresyonistlerin öncüsü yapan özelliklerdir."
+      }
+    },
+    {
+      "title": "Danaë",
+      "artist": "Orazio Gentileschi",
+      "artist_life": "1563–1639",
+      "date": "c. 1623",
+      "medium": "oil on canvas",
+      "culture": "Italy",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1971.101",
+      "story_en": "Danaë’s father feared a prophecy that his grandson would kill him, so he imprisoned his daughter to protect her from suitors. Yet Jupiter, king of the gods, fell in love with Danaë, and he came to her in the form of gold streaming from the sky. Gentileschi adopted Caravaggio’s method of painting directly from models, pulled to the front of the picture plane, which gives the painting a startling, tangible quality. However, the graceful way he handled paint and human gestures lends the work a poetic quality unique to the artist. The gauzy scarf draped over Danaë was a studio prop present in many of Orazio's paintings.",
+      "license": "CC0",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "cleveland",
+      "source_id": 145463,
+      "slug": "orazio-gentileschi-danae",
+      "image": "images/orazio-gentileschi-danae.jpg",
+      "source_px": [
+        3400,
+        2436
+      ],
+      "tv": {
+        "title": "Danae",
+        "artist": "Orazio Gentileschi",
+        "year": "y. 1623",
+        "movement": "Barok",
+        "story": "Mitolojide Kral Akrisios, torununun kendisini öldüreceği kehanetinden korkup kızı Danae'yi kapalı bir kuleye kapatır. Ama Zeus ona altın yağmuru olarak girer; bu birleşmeden kahraman Perseus doğar. Gentileschi, Caravaggio'nun dramatik ışığını zarif kumaş dokularıyla birleştirdi."
+      }
+    },
+    {
+      "title": "Mount Sainte-Victoire",
+      "artist": "Paul Cezanne",
+      "artist_life": "1839–1906",
+      "date": "c. 1904",
+      "medium": "oil on fabric",
+      "culture": "France, late 19th-early 20th Century",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1958.21",
+      "story_en": "During the last 20 years of his life, Cezanne repeatedly painted Mount Sainte-Victoire near his home in Aix-en-Provence in southern France. Cezanne painted this view from life at one of his favorite sites, a small road that led from Aix eastward toward Mount Sainte-Victoire. He set up his easel at the edge of the road where he could see two umbrella pines and the mountain towering over the scene. A branch of one of the pines extends from the left of the canvas across the sky, echoing the slope of the mountain, linking the near and the far. Cezanne created 36 paintings and 45 watercolors of Mount Sainte-Victoire. He was preoccupied with this subject and painted this mountain repeatedly until his death.",
+      "license": "CC0",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "cleveland",
+      "source_id": 135185,
+      "slug": "paul-cezanne-mount-sainte-victoire",
+      "image": "images/paul-cezanne-mount-sainte-victoire.jpg",
+      "source_px": [
+        3400,
+        2697
+      ],
+      "tv": {
+        "title": "Sainte-Victoire Dağı",
+        "artist": "Paul Cezanne",
+        "year": "y. 1904",
+        "movement": "Post-Empresyonizm",
+        "story": "Cézanne hayatının son yirmi yılında, Aix-en-Provence'taki evinin yakınındaki Sainte-Victoire Dağı'nı otuzdan fazla yağlı boya tabloda resmetti. Bu geç dönem versiyonunda manzara, renkli fırça darbelerinden oluşan bir mozaiğe dönüşür. Bu yaklaşım, 20. yüzyıl soyut sanatının habercisidir."
+      }
+    },
+    {
+      "title": "Christ and the Virgin in the House at Nazareth",
+      "artist": "Francisco de Zurbarán",
+      "artist_life": "1598–1664",
+      "date": "c. 1640",
+      "medium": "oil on canvas",
+      "culture": "Spain",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1960.117",
+      "story_en": "Stories of Christ’s childhood and adolescence became increasingly popular during the Counter-Reformation because they were easily understood by a broad public. Rather than taking a story from the Bible, Zurbarán appears to have invented this subject, in which Jesus pricks himself on a crown of thorns he is weaving, foretelling his later torment at the Crucifixion. Despite the grand scale and monumental figures, the work has remarkable intimacy and quietness, emphasizing such details as the Virgin’s tears. Zurbarán, also a still-life painter, tilts the tabletop to emphasize the symbolic books and fruit.",
+      "license": "CC0",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "cleveland",
+      "source_id": 136217,
+      "slug": "francisco-de-zurbaran-christ-and-the-virgin-in-the-house-at-",
+      "image": "images/francisco-de-zurbaran-christ-and-the-virgin-in-the-house-at-.jpg",
+      "source_px": [
+        3400,
+        2524
+      ],
+      "tv": {
+        "title": "Nasıra'daki Evde İsa ve Meryem",
+        "artist": "Francisco de Zurbarán",
+        "year": "y. 1640",
+        "movement": "İspanyol Barok",
+        "story": "Karşı Reform döneminde, İsa'nın çocukluğunu anlatan sade sahneler halkın kolayca anlayabildiği konular olduğu için çok sevildi. Zurbarán genç İsa'yı dikenlerden bir taç örerken gösterir; parmağına batan diken, gelecekteki çarmıha gerilmenin habercisi olur. Meryem ise endişeyle onu izler."
+      }
+    },
+    {
+      "title": "Mural Fragment with Elite Male and Maguey Cactus Leaves",
+      "artist": "Unknown",
+      "artist_life": "?–?",
+      "date": "500–550",
+      "medium": "fresco on wall fragment",
+      "culture": "Central Mexico, Tlacuilapaxco apartment compound(?), Teotihuacán style, Classic Period",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1963.252",
+      "story_en": "This richly dressed elite male belonged to a row of identical figures who processed along the walls of a patio in one of Teotihuacán’s wealthy apartment compounds. He offers a chant or prayer, materialized in a mouth scroll, along with a flower-filled libation that cascades from one hand. In the other hand, he carries an incense bag. The thorny spines of the maguey cactus, in front and behind, may allude to the offering of precious blood and a ritual beverage made from the cactus’s sap (pulque, a less refined form of tequila). The spines are thrust into objects that may represent bundles or plots of land. This fragment is from a larger composition that covered the walls of a patio at Teotihuacan.",
+      "license": "CC0",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "cleveland",
+      "source_id": 138881,
+      "slug": "unknown-mural-fragment-with-elite-male-and-maguey-cactus-lea",
+      "image": "images/unknown-mural-fragment-with-elite-male-and-maguey-cactus-lea.jpg",
+      "source_px": [
+        3400,
+        2366
+      ],
+      "tv": {
+        "title": "Seçkin Bir Erkek ve Agave Yapraklarıyla Duvar Resmi Parçası",
+        "artist": "",
+        "year": "500–550",
+        "movement": "Teotihuakan sanatı",
+        "story": "Bu zengin giyimli figür, Meksika'daki antik Teotihuakan şehrinde varlıklı bir apartman yapısının avlu duvarlarında yürüyen bir dizi aynı figürden biriydi. Elindeki keseden saçılan tohumlar ve agave yaprakları bereketi simgeler. Teotihuakan, döneminde dünyanın en büyük şehirlerinden biriydi."
+      }
+    },
+    {
+      "title": "The Dutton Family in the Drawing Room of Sherborne Park, Gloucestershire",
+      "artist": "Johann Zoffany",
+      "artist_life": "1733–1810",
+      "date": "c. 1772",
+      "medium": "oil on canvas",
+      "culture": "England",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/2023.122",
+      "story_en": "This type of picture, known as a conversation piece, was invented in England in the 1700s and popular for the informal way it represented families. A father and daughter, mother and son, are strategizing over the next hand in a game of cards. The family recently lost a loved one, so the parents are dressed in full mourning (black clothing), and the siblings in lesser mourning (mauve, white, and gray). This is an idealized, not actual, room showing the sitters’ fashionable interior decorating aspirations.",
+      "license": "CC0",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "cleveland",
+      "source_id": 543981,
+      "slug": "johann-zoffany-the-dutton-family-in-the-drawing-room-of-sher",
+      "image": "images/johann-zoffany-the-dutton-family-in-the-drawing-room-of-sher.jpg",
+      "source_px": [
+        3400,
+        2707
+      ],
+      "tv": {
+        "title": "Sherborne Malikânesinin Salonunda Dutton Ailesi",
+        "artist": "Johann Zoffany",
+        "year": "y. 1772",
+        "movement": "Rokoko",
+        "story": "'Sohbet tablosu' denen bu tür, 18. yüzyıl İngiltere'sinde aileleri gündelik ve samimi bir anda göstermek için doğdu. Zoffany, Dutton ailesini malikânelerinin salonunda kâğıt oynarken resmeder. Kadının izleyiciye çevirdiği koz kartı, ailenin hayatta kazandığı başarıya bir göndermedir."
+      }
+    },
+    {
+      "title": "Panoramic View of the Alps, Les Dents du Midi",
+      "artist": "Gustave Courbet",
+      "artist_life": "1819–1877",
+      "date": "1877",
+      "medium": "oil on fabric",
+      "culture": "France",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1964.420",
+      "story_en": "Courbet was still working on this large landscape, intended for the Paris Universal Exposition of 1879, when he died in December 1877. He painted it during his exile in Switzerland, where he had fled after being condemned for subversive activities in the Paris Commune of 1871. The view looks south over Lake Geneva toward the mountains called Les Dents du Midi. While some areas are heavily worked with a palette knife, the lower right remains unfinished. This late, unfinished painting reveals some of Courbet's techniques. At the top of the mountains you can see how different brushstrokes and thickly applied paint were used to differentiate the texture of the clouds from the snow.",
+      "license": "CC0",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "cleveland",
+      "source_id": 141168,
+      "slug": "gustave-courbet-panoramic-view-of-the-alps-les-dents-du-midi",
+      "image": "images/gustave-courbet-panoramic-view-of-the-alps-les-dents-du-midi.jpg",
+      "source_px": [
+        3400,
+        2428
+      ],
+      "tv": {
+        "title": "Alpler'in Panoramik Görünümü, Dents du Midi",
+        "artist": "Gustave Courbet",
+        "year": "1877",
+        "movement": "Realizm",
+        "story": "Courbet, Paris Komünü'ne katıldığı gerekçesiyle sürgüne gönderildiği İsviçre'de bu dev manzara üzerinde çalışıyordu. Tabloyu 1879 Paris Dünya Fuarı'na yetiştirmeyi planlıyordu ama Aralık 1877'de öldü. Sağ taraftaki bitmemiş kısımlar, sanatçının yarıda kalan son büyük eserine tanıklık eder."
+      }
+    },
+    {
+      "title": "Books and Scholars’ Accoutrements",
+      "artist": "Yi Taek-gyun",
+      "artist_life": "1808–1883",
+      "date": "late 1800s",
+      "medium": "ten-panel folding screen; ink and color on silk",
+      "culture": "Korea, Joseon dynasty (1392–1910)",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/2011.37",
+      "story_en": "First produced around the second half of the eighteenth century, <em>chaekgado</em> (literally, “pictures of bookshelves”) flourished throughout the 1800s as a royal emblem. And soon this pictorial genre became a popular furnishing item for aristocrats' elegant studies. The third panel from the right bears a hidden seal that reveals the artist: Yi Taek-gyun, a prominent court artist active in the late 1800s. A convincing hypothesis that connects the Korean <em>chaekgado</em> tradition with the Renaissance tradition of illusionistic studiolo through the technique of trompe-l'œil and Chinese Qing period treasured cabinet paintings was first made in Park Shim-eun's thesis (2002).",
+      "license": "CC0",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "cleveland",
+      "source_id": 169545,
+      "slug": "yi-taek-gyun-books-and-scholars-accoutrements",
+      "image": "images/yi-taek-gyun-books-and-scholars-accoutrements.jpg",
+      "source_px": [
+        3400,
+        1915
+      ],
+      "tv": {
+        "title": "Kitaplar ve Bilgin Eşyaları (Çekgado)",
+        "artist": "Yi Taek-gyun",
+        "year": "1800'lerin sonu",
+        "movement": "Joseon dönemi resmi",
+        "story": "Çekgado, yani 'kitaplık resimleri', 18. yüzyıl Kore'sinde bilgi ve erdemin simgesi olarak doğdu ve Joseon sarayından halka yayıldı. Yi Taek-gyun'un bu katlanır paravanında kitaplar, vazolar ve yazı takımları ilk bakışta gerçek bir rafa bakıyormuş gibi bir derinlik hissi verir."
+      }
+    },
+    {
+      "title": "Still Life with Meat, Fish, Vegetables, and Fruit",
+      "artist": "Jacob van Hulsdonck",
+      "artist_life": "1582–1647",
+      "date": "c. 1615–20",
+      "medium": "Oil on panel, the reverse prepared with gesso",
+      "culture": "Flanders",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/2018.258",
+      "story_en": "Jacob van Hulsdonck depicted a colorful array of foods, and tablewares ranging from an earthenware trencher to delicate Chinese porcelain—an expensive luxury made possible by international trade. For seventeenth-century viewers, the quantity and variety of foods would have represented a utopian world without scarcity or hunger. Partially eaten food and an overturned glass suggest that diners have just departed, leaving insects to explore the remains. Hulsdonck thoughtfully included condiments here: butter, lemon, parsley for the trotters, and a dab of mustard for the ham.",
+      "license": "CC0",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "cleveland",
+      "source_id": 315934,
+      "slug": "jacob-van-hulsdonck-still-life-with-meat-fish-vegetables-and",
+      "image": "images/jacob-van-hulsdonck-still-life-with-meat-fish-vegetables-and.jpg",
+      "source_px": [
+        3400,
+        2344
+      ],
+      "tv": {
+        "title": "Et, Balık, Sebze ve Meyveli Natürmort",
+        "artist": "Jacob van Hulsdonck",
+        "year": "y. 1615–20",
+        "movement": "Flaman Barok",
+        "story": "Jacob van Hulsdonck masaya renkli yiyeceklerden ve topraktan bir tabaktan pahalı Çin porselenine uzanan sofra eşyalarından oluşan bir bolluk sergisi kurar. 17. yüzyıl Anvers'inde bu tür tablolar, ticaretle zenginleşen ailelerin evlerinde refahın bir göstergesiydi."
+      }
+    },
+    {
+      "title": "Snowscape with Figures",
+      "artist": "Kim Si",
+      "artist_life": "1524–1593",
+      "date": "1584",
+      "medium": "hanging scroll; ink on silk",
+      "culture": "Korea, Joseon dynasty (1392–1910)",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/1987.187",
+      "story_en": "This hanging scroll is a rare surviving example of early Joseon period painting. The painter Kim Si (1481–1537) was a member of the aristocracy, or high-ranking men. However, after his father, Kim Anro (1481–1537) fell out of power, Kim Si retreated himself and spent his life as a reclusive artist. <br><br>In such a context, this image of a solitary scholar in his studio surrounded by trees and snow-covered mountains does not simply render an idealized life of a recluse focusing on scholarly pursuits; rather, it is the painter’s mindscape, indicating that the glory of his family has become a forgotten part of his past. Having retreated to the snow-covered mountains, a scholar sits in his studio surrounded by trees. An empty wooden bridge in the distance appears to be longing for friends from afar. Such iconography often evokes the idea of an idealized recluse focusing on scholarly pursuits.",
+      "license": "CC0",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "cleveland",
+      "source_id": 153664,
+      "slug": "kim-si-snowscape-with-figures",
+      "image": "images/kim-si-snowscape-with-figures.jpg",
+      "source_px": [
+        3400,
+        2707
+      ],
+      "tv": {
+        "title": "Figürlerle Karlı Manzara",
+        "artist": "Kim Si",
+        "year": "1584",
+        "movement": "Joseon dönemi resmi",
+        "story": "Bu asma rulo, erken Joseon dönemi Kore resminden günümüze ulaşabilmiş nadir örneklerden biri. Aristokrat sınıftan gelen Kim Si, Çin manzara geleneğini Kore'ye özgü bir sadelikle yorumladı. Karlı dağların arasında küçük yolcular, doğanın büyüklüğü karşısında insanın yerini hatırlatır."
+      }
+    },
+    {
+      "title": "Orchids and Rocks",
+      "artist": "Yi Ha-eung",
+      "artist_life": "1820–1898",
+      "date": "1897–98",
+      "medium": "Eight-panel folding screen; ink on silk",
+      "culture": "Korea, Joseon dynasty (1392–1910), Korean Empire period (1897–1910)",
+      "museum": "Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/2015.138",
+      "story_en": "Yi Ha-eung (1820−1898), the artist of this eight-panel folding screen, was one of the most influential men in late 19th-century Korea. Acting as the regent for his son, King Gojong (1852−1919), who ascended the throne at the age of thirteen, Yi ruled Korea from 1866 to 1873. In addition to his illustrious political career, Yi was also recognized as one of the most celebrated artists who led the revival of literati art in late 19th-century Korean art. In particular, he was recognized as the master of orchids, one of the “Four Gentlemen” (plum, orchid, chrysanthemum, and bamboo) themes. <br><br>Solely relying on monochrome ink, Yi depicted the curvilinear silhouettes of cymbidium orchid leaves dramatically hanging down from cliffs. Growing in wilderness and redolent with fragrance, orchids were often associated with the perseverance of principled gentlemen, and thus became one of the most popular subjects of scholar-artists' paintings.On the upper right corner of the far left panel, Yi wrote a short inscription stating that he painted the work at the age of 80. The artist of this elegant painting is the formidable politician Yi Ha-eung (1820–1898), who is known for a seclusion policy that aimed to protect Korea and its sovereignty from foreign influences.",
+      "license": "CC0",
+      "movement": [],
+      "wikidata": null,
+      "wiki_en": null,
+      "wiki_tr": null,
+      "source": "cleveland",
+      "source_id": 86399,
+      "slug": "yi-ha-eung-orchids-and-rocks",
+      "image": "images/yi-ha-eung-orchids-and-rocks.jpg",
+      "source_px": [
+        3400,
+        1518
+      ],
+      "tv": {
+        "title": "Orkideler ve Kayalar",
+        "artist": "Yi Ha-eung",
+        "year": "1897–98",
+        "movement": "Edebiyatçı resmi",
+        "story": "Yi Ha-eung, oğlu kral olduğunda Kore'yi naip olarak yöneten, 19. yüzyılın en güçlü isimlerinden biriydi. Siyasi gücünü kaybettikten sonra kendini orkide resmine verdi. Sekiz panelli bu paravandaki zarif orkideler, Doğu Asya'da erdemli ve dürüst insanın simgesidir."
+      }
     }
   ]
 }
