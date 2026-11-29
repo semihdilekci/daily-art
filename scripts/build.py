@@ -11,8 +11,8 @@ from PIL import Image, ImageFilter, ImageStat
 
 ROOT = Path(__file__).resolve().parent.parent
 W, H = 1920, 1080
-MIN_SRC = 2000          # reject sources whose long edge is smaller than this
-MIN_ASPECT = 1.25       # home screen crops to 16:9, so only landscape works
+MIN_SRC = 1900          # reject sources whose long edge is smaller than this
+MIN_ASPECT = 1.20       # home screen crops to 16:9, so only landscape works
 UA = {"User-Agent": "daily-art-builder/1.0"}
 S = requests.Session(); S.headers.update(UA)
 
@@ -110,6 +110,10 @@ def main():
     longs = {}
     for f in sorted((ROOT / "curation/long").glob("*.json")):
         longs.update(json.loads(f.read_text()))
+    # curation/new/*.json: {key: {title, year, movement, story, long}}
+    for f in sorted((ROOT / "curation/new").glob("*.json")):
+        for k, v in json.loads(f.read_text()).items():
+            trs.setdefault(k, v); longs.setdefault(k, v.get("long", ""))
     for a in result:
         t = trs.get(f"{a['source']}:{a['source_id']}", {})
         mv = (a["movement"] or [{}])[0]
