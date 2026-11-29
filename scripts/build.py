@@ -12,7 +12,8 @@ from PIL import Image, ImageFilter, ImageStat
 ROOT = Path(__file__).resolve().parent.parent
 W, H = 1920, 1080
 MIN_SRC = 1900          # reject sources whose long edge is smaller than this
-MIN_ASPECT = 1.20       # home screen crops to 16:9, so only landscape works
+# Rule: no cropping. Only works whose shape fits 16:9 (1.78) within ±5%; launcher fits them uncropped.
+MIN_ASPECT, MAX_ASPECT = 1.68, 1.88
 UA = {"User-Agent": "daily-art-builder/1.0"}
 S = requests.Session(); S.headers.update(UA)
 
@@ -43,6 +44,20 @@ def met(i):
                 story_en="", image_url=d["primaryImage"], license="CC0",
                 _wikidata=(d.get("objectWikidata_URL") or "").rsplit("/", 1)[-1] or None)
 
+_POOLS = {}
+def pooled(source, i):
+    """Sources without a live metadata API: metadata comes from curation/candidates_<source>.json"""
+    if source not in _POOLS:
+        _POOLS[source] = {str(x["id"]): x for x in json.loads((ROOT / f"curation/candidates_{source}.json").read_text())}
+    x = _POOLS[source][str(i)]
+    museum = {"nga": "National Gallery of Art, Washington", "smk": "Statens Museum for Kunst, Kopenhag",
+              "rijks": "Rijksmuseum, Amsterdam"}[source]
+    url = {"nga": lambda: x["iiif"] + "/full/max/0/default.jpg", "smk": lambda: x["image"],
+           "rijks": lambda: x["image"]}[source]()
+    return dict(title=x["title"], artist=x.get("artist") or "Unknown", artist_life="", date=x.get("date"),
+                medium=x.get("medium"), culture="", museum=museum, url=None, story_en="",
+                image_url=url, license="CC0", _wikidata=x.get("wikidata"))
+
 def wikidata_from_title(title):
     r = S.get("https://en.wikipedia.org/w/api.php", params=dict(action="query", prop="pageprops",
               titles=title, format="json", redirects=1), timeout=30).json()
@@ -71,9 +86,9 @@ def wiki_summary(lang, title):
 def render(url, out):
     raw = Image.open(io.BytesIO(S.get(url, timeout=120).content)).convert("RGB")
     if max(raw.size) < MIN_SRC: raise ValueError(f"source too small {raw.size}")
-    if raw.width / raw.height < MIN_ASPECT: raise ValueError(f"not landscape {raw.size}")
-    # cover-scale: short side fills the screen, launcher does the final 16:9 crop
-    scale = max(W / raw.width, H / raw.height)
+    if not MIN_ASPECT <= raw.width / raw.height <= MAX_ASPECT: raise ValueError(f"not 16:9 {raw.size}")
+    # fit-scale: whole artwork inside 1920x1080, never cropped
+    scale = min(W / raw.width, H / raw.height)
     art = raw.resize((round(raw.width * scale), round(raw.height * scale)), Image.LANCZOS)
     art.save(out, "JPEG", quality=94, subsampling=0, optimize=True, progressive=True)
     return raw.size
@@ -89,7 +104,7 @@ def main():
         if key in existing and not force:
             result.append(existing[key]); continue
         try:
-            a = {"cleveland": cleveland, "met": met}[e["source"]](e["id"])
+            a = cleveland(e["id"]) if e["source"] == "cleveland" else met(e["id"]) if e["source"] == "met" else pooled(e["source"], e["id"])
             met_qid = a.pop("_wikidata", None)
             qid = (wikidata_from_title(e["wikipedia"]) if e.get("wikipedia") else None) or met_qid
             movements, en_t, tr_t = wikidata_info(qid) if qid else ([], e.get("wikipedia"), None)

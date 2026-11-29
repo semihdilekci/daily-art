@@ -1,0 +1,1506 @@
+[
+ {
+  "source": "nga",
+  "id": 1147,
+  "title": "Wivenhoe Park, Essex",
+  "artist": "John Constable",
+  "date": "1816",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/c49fa4a0-1e3a-4038-b7dd-ad9036146e73",
+  "px": [
+   22841,
+   12370
+  ],
+  "aspect": 1.85,
+  "wikidata": "Q18589150",
+  "fame": 9
+ },
+ {
+  "source": "nga",
+  "id": 124525,
+  "title": "The Last of the Buffalo",
+  "artist": "Albert Bierstadt",
+  "date": "1888-1889",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/d5d978ed-61c4-4c14-8c5d-1c2444d76301",
+  "px": [
+   10602,
+   6252
+  ],
+  "aspect": 1.7,
+  "wikidata": "Q20189937",
+  "fame": 8
+ },
+ {
+  "source": "nga",
+  "id": 52192,
+  "title": "The Harbor at Lorient",
+  "artist": "Berthe Morisot",
+  "date": "1869",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/bf6c7c73-82e8-4ef7-8ac8-71920c8eb2b9",
+  "px": [
+   27871,
+   16521
+  ],
+  "aspect": 1.69,
+  "wikidata": "Q3225805",
+  "fame": 6
+ },
+ {
+  "source": "nga",
+  "id": 168845,
+  "title": "The Repose",
+  "artist": "Jean-Baptiste-Camille Corot",
+  "date": "1860, reworked c. 1865/1870",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/af9c0d2b-39d7-4da8-980d-9dde91d374dd",
+  "px": [
+   19893,
+   11334
+  ],
+  "aspect": 1.76,
+  "wikidata": "Q20188423",
+  "fame": 5
+ },
+ {
+  "source": "nga",
+  "id": 46474,
+  "title": "Autumn - On the Hudson River",
+  "artist": "Jasper Francis Cropsey",
+  "date": "1860",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/0253c293-4cc1-4131-89a9-f2c997aebba0",
+  "px": [
+   47306,
+   26078
+  ],
+  "aspect": 1.81,
+  "wikidata": "Q20188414",
+  "fame": 4
+ },
+ {
+  "source": "nga",
+  "id": 46682,
+  "title": "Odalisque",
+  "artist": "Auguste Renoir",
+  "date": "1870",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/ff85b5dc-6632-465f-a147-a2077fda92cb",
+  "px": [
+   22527,
+   12613
+  ],
+  "aspect": 1.79,
+  "wikidata": "Q20188732",
+  "fame": 4
+ },
+ {
+  "source": "nga",
+  "id": 10,
+  "title": "The Nativity with the Prophets Isaiah and Ezekiel",
+  "artist": "Duccio di Buoninsegna",
+  "date": "1308-1311",
+  "medium": "tempera on single poplar panel",
+  "iiif": "https://api.nga.gov/iiif/e66c8f60-ee91-46eb-9f70-a87ea34b76d4",
+  "px": [
+   20193,
+   11247
+  ],
+  "aspect": 1.8,
+  "wikidata": "Q3873252",
+  "fame": 3
+ },
+ {
+  "source": "nga",
+  "id": 41673,
+  "title": "River Landscape",
+  "artist": "Annibale Carracci",
+  "date": "c. 1590",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/0e373a5e-718d-40a2-bc6b-47be1812459b",
+  "px": [
+   5970,
+   3510
+  ],
+  "aspect": 1.7,
+  "wikidata": "Q20176833",
+  "fame": 3
+ },
+ {
+  "source": "nga",
+  "id": 163184,
+  "title": "The Concert",
+  "artist": "Gerrit van Honthorst",
+  "date": "1623",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/c66840d0-00b2-47d1-a4de-d157ad5712c2",
+  "px": [
+   32438,
+   19332
+  ],
+  "aspect": 1.68,
+  "wikidata": "Q20177016",
+  "fame": 3
+ },
+ {
+  "source": "nga",
+  "id": 39763,
+  "title": "Right and Left",
+  "artist": "Winslow Homer",
+  "date": "1909",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/9ef2a890-2516-4f5a-bcc7-cc70a22125b5",
+  "px": [
+   36241,
+   20975
+  ],
+  "aspect": 1.73,
+  "wikidata": "Q7333592",
+  "fame": 2
+ },
+ {
+  "source": "nga",
+  "id": 41620,
+  "title": "Saint Benedict Orders Saint Maurus to the Rescue of Saint Placidus",
+  "artist": "Fra Filippo Lippi",
+  "date": "c. 1445/1450",
+  "medium": "tempera on panel",
+  "iiif": "https://api.nga.gov/iiif/2782d749-73fa-477a-be42-ce1f155ae30d",
+  "px": [
+   27026,
+   15580
+  ],
+  "aspect": 1.73,
+  "wikidata": "Q3946834",
+  "fame": 2
+ },
+ {
+  "source": "nga",
+  "id": 71503,
+  "title": "Lake Lucerne",
+  "artist": "Albert Bierstadt",
+  "date": "1858",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/5f1692b3-d8ed-4a65-a4f5-281387550c8d",
+  "px": [
+   7153,
+   4272
+  ],
+  "aspect": 1.67,
+  "wikidata": "Q20188398",
+  "fame": 2
+ },
+ {
+  "source": "nga",
+  "id": 33970,
+  "title": "Hound and Hunter",
+  "artist": "Winslow Homer",
+  "date": "1892",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/aff699f3-2ce5-4b10-b58d-0736f1ae3760",
+  "px": [
+   35432,
+   20615
+  ],
+  "aspect": 1.72,
+  "wikidata": "Q20190316",
+  "fame": 1
+ },
+ {
+  "source": "nga",
+  "id": 46479,
+  "title": "The Beach at Villerville",
+  "artist": "Eugène Boudin",
+  "date": "1864",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/b94db39d-9c08-4e31-9373-a042b662ead6",
+  "px": [
+   20392,
+   12096
+  ],
+  "aspect": 1.69,
+  "wikidata": "Q20188646",
+  "fame": 1
+ },
+ {
+  "source": "nga",
+  "id": 46480,
+  "title": "On the Beach, Trouville",
+  "artist": "Eugène Boudin",
+  "date": "1887",
+  "medium": "oil on wood",
+  "iiif": "https://api.nga.gov/iiif/647b0ec9-3894-4e13-b0ae-a263b4898abe",
+  "px": [
+   4939,
+   2766
+  ],
+  "aspect": 1.79,
+  "wikidata": "Q20189875",
+  "fame": 1
+ },
+ {
+  "source": "nga",
+  "id": 46481,
+  "title": "On the Beach",
+  "artist": "Eugène Boudin",
+  "date": "1894",
+  "medium": "oil on wood",
+  "iiif": "https://api.nga.gov/iiif/23a2e880-4b64-4ac1-95de-42f391a759ea",
+  "px": [
+   5176,
+   2969
+  ],
+  "aspect": 1.74,
+  "wikidata": "Q20190432",
+  "fame": 1
+ },
+ {
+  "source": "nga",
+  "id": 52156,
+  "title": "Beach at Trouville",
+  "artist": "Eugène Boudin",
+  "date": "1864/1865",
+  "medium": "oil on wood",
+  "iiif": "https://api.nga.gov/iiif/c50251b6-5e1f-4fdc-a37c-153a42b2fe2b",
+  "px": [
+   14805,
+   7951
+  ],
+  "aspect": 1.86,
+  "wikidata": "Q20188645",
+  "fame": 1
+ },
+ {
+  "source": "nga",
+  "id": 61364,
+  "title": "Beach Scene at Trouville",
+  "artist": "Eugène Boudin",
+  "date": "1863",
+  "medium": "oil on wood",
+  "iiif": "https://api.nga.gov/iiif/85f2142e-1b34-4e75-a077-62de44276f88",
+  "px": [
+   5167,
+   3104
+  ],
+  "aspect": 1.66,
+  "wikidata": "Q20188635",
+  "fame": 1
+ },
+ {
+  "source": "nga",
+  "id": 66399,
+  "title": "The Western Ramparts at Aigues-Mortes",
+  "artist": "Frédéric Bazille",
+  "date": "1867",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/97460341-dbc0-4d49-84fa-cf52b6ca7324",
+  "px": [
+   23403,
+   13873
+  ],
+  "aspect": 1.69,
+  "wikidata": "Q20188701",
+  "fame": 1
+ },
+ {
+  "source": "nga",
+  "id": 66401,
+  "title": "Concert at the Casino of Deauville",
+  "artist": "Eugène Boudin",
+  "date": "1865",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/cb524d0a-8ec6-400d-a6ee-e90bcb0cf74a",
+  "px": [
+   10067,
+   5666
+  ],
+  "aspect": 1.78,
+  "wikidata": "Q20188662",
+  "fame": 1
+ },
+ {
+  "source": "nga",
+  "id": 80924,
+  "title": "The Fortress of Königstein",
+  "artist": "Bernardo Bellotto",
+  "date": "1756-1758",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/8b3b5c3e-0b36-4229-bbcf-645cd16126f9",
+  "px": [
+   33518,
+   18638
+  ],
+  "aspect": 1.8,
+  "wikidata": "Q19681644",
+  "fame": 1
+ },
+ {
+  "source": "nga",
+  "id": 95657,
+  "title": "The Fortress of Königstein: Courtyard with the Magdalenenburg",
+  "artist": "Bernardo Bellotto",
+  "date": "1756-1758",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/50ffb28d-01f3-407c-a05a-18db09870abc",
+  "px": [
+   6641,
+   3972
+  ],
+  "aspect": 1.67,
+  "wikidata": "Q19681645",
+  "fame": 1
+ },
+ {
+  "source": "nga",
+  "id": 133518,
+  "title": "An Aztec Sculptor",
+  "artist": "George de Forest Brush",
+  "date": "1887",
+  "medium": "oil on wood",
+  "iiif": "https://api.nga.gov/iiif/d084076a-25c7-471b-adba-ee2506b0fadb",
+  "px": [
+   5130,
+   2745
+  ],
+  "aspect": 1.87,
+  "wikidata": "Q20189846",
+  "fame": 1
+ },
+ {
+  "source": "nga",
+  "id": 166427,
+  "title": "Buffalo Trail: The Impending Storm",
+  "artist": "Albert Bierstadt",
+  "date": "1869",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/8681fef5-68c8-4449-9a71-4722f0bc2899",
+  "px": [
+   22191,
+   13222
+  ],
+  "aspect": 1.68,
+  "wikidata": "Q20188717",
+  "fame": 1
+ },
+ {
+  "source": "nga",
+  "id": 178080,
+  "title": "Fair in Brittany",
+  "artist": "Eugène Boudin",
+  "date": "1874",
+  "medium": "oil on wood",
+  "iiif": "https://api.nga.gov/iiif/88b584ac-904a-41f6-ae3a-0bada5224a3e",
+  "px": [
+   12259,
+   7071
+  ],
+  "aspect": 1.73,
+  "wikidata": "Q46630094",
+  "fame": 1
+ },
+ {
+  "source": "nga",
+  "id": 195505,
+  "title": "After the Storm",
+  "artist": "Willem van de Velde the Younger and Studio",
+  "date": "c. 1700",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/924cb48a-cde6-4204-9beb-a2916a065157",
+  "px": [
+   11691,
+   6872
+  ],
+  "aspect": 1.7,
+  "wikidata": "Q46625230",
+  "fame": 1
+ },
+ {
+  "source": "nga",
+  "id": 15,
+  "title": "The Adoration of the Magi",
+  "artist": "Giovanni di Paolo",
+  "date": "c. 1450",
+  "medium": "tempera on panel",
+  "iiif": "https://api.nga.gov/iiif/851eaa44-5707-44d8-910e-42c41c557110",
+  "px": [
+   6321,
+   3598
+  ],
+  "aspect": 1.76,
+  "wikidata": "Q20173683",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 241,
+  "title": "Study for a Ceiling with the Personification of Counsel",
+  "artist": "Giovanni Battista Tiepolo",
+  "date": "before c. 1762",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/ec91a058-14aa-47ca-810d-9f31b3006062",
+  "px": [
+   30901,
+   17501
+  ],
+  "aspect": 1.77,
+  "wikidata": "Q20178221",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 283,
+  "title": "Venus and Cupid in a Landscape",
+  "artist": "Circle of Giorgione",
+  "date": "c. 1505/1515",
+  "medium": "oil on panel",
+  "iiif": "https://api.nga.gov/iiif/ec364854-49e3-4276-b68c-3bfcc412d148",
+  "px": [
+   12188,
+   6588
+  ],
+  "aspect": 1.85,
+  "wikidata": "Q20175032",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 321,
+  "title": "The Worship of the Golden Calf",
+  "artist": "Workshop of Jacopo Tintoretto",
+  "date": "c. 1594",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/9d65469d-7f64-4f58-8123-527ba3865458",
+  "px": [
+   6007,
+   3489
+  ],
+  "aspect": 1.72,
+  "wikidata": "Q20176702",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 1139,
+  "title": "Orpheus",
+  "artist": "Venetian 16th Century",
+  "date": "c. 1515",
+  "medium": "oil on panel transferred to canvas",
+  "iiif": "https://api.nga.gov/iiif/ce416206-8ba6-4eb3-b05c-8172fafab670",
+  "px": [
+   9778,
+   5617
+  ],
+  "aspect": 1.74,
+  "wikidata": "Q20175396",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 1150,
+  "title": "View near Epernon",
+  "artist": "Jean-Baptiste-Camille Corot",
+  "date": "1850/1860",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/0410a6f0-36dc-465d-bf8a-2a77fc3d07a5",
+  "px": [
+   6630,
+   3983
+  ],
+  "aspect": 1.66,
+  "wikidata": "Q20188004",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 1180,
+  "title": "At the Races",
+  "artist": "Edouard Manet",
+  "date": "c. 1875",
+  "medium": "oil on wood",
+  "iiif": "https://api.nga.gov/iiif/dcde3408-0a60-4a75-9ff7-d4b86aa888f1",
+  "px": [
+   6472,
+   3729
+  ],
+  "aspect": 1.74,
+  "wikidata": "Q20188785",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 41601,
+  "title": "The Martyrdom of Saint Catherine",
+  "artist": "Antwerp 16th Century (Possibly Matthys Cock)",
+  "date": "c. 1540",
+  "medium": "oil on plywood transferred from panel",
+  "iiif": "https://api.nga.gov/iiif/a189c02e-3c60-4d9d-b70c-c9030f9da2a9",
+  "px": [
+   23497,
+   12442
+  ],
+  "aspect": 1.89,
+  "wikidata": "Q20176248",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 41701,
+  "title": "Pietà (The Dead Christ Mourned by Nicodemus and Two Angels)",
+  "artist": "Filippino Lippi",
+  "date": "c. 1500",
+  "medium": "oil (and possibly tempera) on panel",
+  "iiif": "https://api.nga.gov/iiif/dd6589b3-550f-4d77-8628-422fa53430b1",
+  "px": [
+   10800,
+   5713
+  ],
+  "aspect": 1.89,
+  "wikidata": "Q20174782",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 42490,
+  "title": "New England Farm in Winter",
+  "artist": "American 19th Century",
+  "date": "1850 or after",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/b69a8ea5-3a2a-4ad2-aae2-b9866594868e",
+  "px": [
+   7139,
+   4261
+  ],
+  "aspect": 1.68,
+  "wikidata": "Q20187989",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 42493,
+  "title": "Imaginary Regatta of America's Cup Winners",
+  "artist": "American 19th Century",
+  "date": "1889 or after",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/4b024641-a5c8-40ca-89da-1c01ef5c3ea7",
+  "px": [
+   7222,
+   4024
+  ],
+  "aspect": 1.79,
+  "wikidata": "Q20190010",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 42498,
+  "title": "The Trotter",
+  "artist": "Charles S. Humphreys",
+  "date": "c. 1860",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/108500f8-2ddd-4214-81ae-3bc6acadbff6",
+  "px": [
+   6952,
+   3785
+  ],
+  "aspect": 1.84,
+  "wikidata": "Q20188427",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 43441,
+  "title": "Emancipation Proclamation",
+  "artist": "A.A. Lamb",
+  "date": "1864 or after",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/c1059816-1dc7-4af1-a5b3-26772de84b08",
+  "px": [
+   31851,
+   18936
+  ],
+  "aspect": 1.68,
+  "wikidata": "Q20188647",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 43638,
+  "title": "Landscape with Buildings",
+  "artist": "American 18th Century",
+  "date": "fourth quarter 18th century",
+  "medium": "oil on wood",
+  "iiif": "https://api.nga.gov/iiif/58bb370c-3b6c-4934-8ada-0e153f238161",
+  "px": [
+   10900,
+   6318
+  ],
+  "aspect": 1.73,
+  "wikidata": "Q20178735",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 43682,
+  "title": "Singerie: The Concert",
+  "artist": "Christophe Huet",
+  "date": "c. 1739",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/d37ea8b5-76c6-4938-87b4-ab5ae0e1532d",
+  "px": [
+   5145,
+   3027
+  ],
+  "aspect": 1.7,
+  "wikidata": "Q20177906",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 43685,
+  "title": "Singerie: The Picnic",
+  "artist": "Christophe Huet",
+  "date": "c. 1739",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/3e095604-1170-4330-9ccc-bfcdac6044ce",
+  "px": [
+   5080,
+   3029
+  ],
+  "aspect": 1.68,
+  "wikidata": "Q20177913",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 45644,
+  "title": "The Square of Saint Mark's, Venice",
+  "artist": "Follower of Francesco Guardi",
+  "date": "c. 1770/1800",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/c9ae1dfd-b93e-4bb7-8a57-22d71997eb47",
+  "px": [
+   6961,
+   3954
+  ],
+  "aspect": 1.76,
+  "wikidata": "Q20178533",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 45865,
+  "title": "Village by the River",
+  "artist": "American 19th Century",
+  "date": "fourth quarter 19th century",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/e09b8a48-bce4-465e-ab99-95b6b5833130",
+  "px": [
+   6953,
+   4107
+  ],
+  "aspect": 1.69,
+  "wikidata": "Q20188806",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 46133,
+  "title": "Church of Santa Maria della Febbre, Rome",
+  "artist": "Pieter Jansz Saenredam",
+  "date": "1629",
+  "medium": "oil on panel",
+  "iiif": "https://api.nga.gov/iiif/a766bbb6-9479-4d14-bffe-a448bdc8b9f5",
+  "px": [
+   10123,
+   5440
+  ],
+  "aspect": 1.86,
+  "wikidata": "Q20177085",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 46143,
+  "title": "Doge Alvise Mocenigo and Family before the Madonna and Child",
+  "artist": "Jacopo Tintoretto",
+  "date": "c. 1575",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/91dc9af2-187b-4fe2-97f6-044b598e7801",
+  "px": [
+   38956,
+   20646
+  ],
+  "aspect": 1.89,
+  "wikidata": "Q20176763",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 46152,
+  "title": "The Porta Portello, Padua",
+  "artist": "Canaletto",
+  "date": "c. 1741/1742",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/dc5b44e5-2145-4e4c-b700-28194dff91d7",
+  "px": [
+   19535,
+   11085
+  ],
+  "aspect": 1.76,
+  "wikidata": "Q19660466",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 46162,
+  "title": "Nymphenburg Palace, Munich",
+  "artist": "Bernardo Bellotto and Workshop",
+  "date": "c. 1761",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/10bcac78-56cd-4f6c-8e42-886cee06c931",
+  "px": [
+   5979,
+   3381
+  ],
+  "aspect": 1.77,
+  "wikidata": "Q19681641",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 46163,
+  "title": "View of Munich",
+  "artist": "Bernardo Bellotto and Workshop",
+  "date": "c. 1761",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/2841a535-cef8-4261-99f4-8a93878a54fd",
+  "px": [
+   38242,
+   21789
+  ],
+  "aspect": 1.76,
+  "wikidata": "Q19681646",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 46189,
+  "title": "Summer",
+  "artist": "Jacopo Tintoretto",
+  "date": "c. 1546/1548",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/b0246c8e-7ee6-4b9f-a021-fa0cc4a2fd81",
+  "px": [
+   27297,
+   14612
+  ],
+  "aspect": 1.87,
+  "wikidata": "Q20176564",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 46581,
+  "title": "Chrysanthemums",
+  "artist": "Unknown or Possibly American 19th Century",
+  "date": "fourth quarter 19th century",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/66525870-5e57-46db-83ef-f9376f9a8949",
+  "px": [
+   6894,
+   4128
+  ],
+  "aspect": 1.67,
+  "wikidata": "Q20188788",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 50255,
+  "title": "Carlo and Ubaldo Resisting the Enchantments of Armida's Nymphs",
+  "artist": "Gian Antonio Guardi and Francesco Guardi",
+  "date": "1750/1755",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/2eea6d86-1364-44ee-a4fe-cbada9e33087",
+  "px": [
+   6589,
+   3513
+  ],
+  "aspect": 1.88,
+  "wikidata": "Q20177997",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 50256,
+  "title": "Erminia and the Shepherds",
+  "artist": "Gian Antonio Guardi and Francesco Guardi",
+  "date": "1750/1755",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/9bac5daf-11c8-4a6d-a834-0f0ad6406fd2",
+  "px": [
+   6205,
+   3479
+  ],
+  "aspect": 1.78,
+  "wikidata": "Q20178001",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 50295,
+  "title": "Peaceful Valley",
+  "artist": "Alexander Helwig Wyant",
+  "date": "c. 1872",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/d5d2e9fe-0964-4067-8e2f-23a45fea5f7d",
+  "px": [
+   7442,
+   4294
+  ],
+  "aspect": 1.73,
+  "wikidata": "Q20188755",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 52221,
+  "title": "Maison de la Poste, Cagnes",
+  "artist": "Auguste Renoir",
+  "date": "1906/1907",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/a09fb093-8aa6-460e-971d-e22dd3425ac8",
+  "px": [
+   6512,
+   3599
+  ],
+  "aspect": 1.81,
+  "wikidata": "Q20191037",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 52254,
+  "title": "Heaton Park Races",
+  "artist": "John Ferneley",
+  "date": "1829",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/db0af639-beb9-43d1-a661-9422c8050a35",
+  "px": [
+   6924,
+   4101
+  ],
+  "aspect": 1.69,
+  "wikidata": "Q20185651",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 52260,
+  "title": "Roses in a Vase",
+  "artist": "French 19th Century",
+  "date": "1880/1900",
+  "medium": "oil on wood",
+  "iiif": "https://api.nga.gov/iiif/5f1d5f48-8378-47b8-bea6-af40486aac4f",
+  "px": [
+   6984,
+   4080
+  ],
+  "aspect": 1.71,
+  "wikidata": "Q20188866",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 52276,
+  "title": "View of the Mall in Saint James's Park",
+  "artist": "after Marco Ricci",
+  "date": "after 1709-1710",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/2ecbcc0b-04a7-4400-9f25-eebb72c3e9fc",
+  "px": [
+   9090,
+   5218
+  ],
+  "aspect": 1.74,
+  "wikidata": "Q20177750",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 52947,
+  "title": "Towboat \"John Birkbeck\"",
+  "artist": "James Bard",
+  "date": "1854",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/af1f039f-aa9a-4f6c-87d8-602f425dc513",
+  "px": [
+   7383,
+   4136
+  ],
+  "aspect": 1.79,
+  "wikidata": "Q20188222",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 56740,
+  "title": "The Congdon Brothers",
+  "artist": "American 19th Century",
+  "date": "c. 1830",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/a2f219c4-c011-4d42-839c-41fdd307d671",
+  "px": [
+   6579,
+   3840
+  ],
+  "aspect": 1.71,
+  "wikidata": "Q20185680",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 57514,
+  "title": "The Loge",
+  "artist": "Edgar Degas",
+  "date": "c. 1883",
+  "medium": "oil on wood",
+  "iiif": "https://api.nga.gov/iiif/e5440a1c-a636-4f4f-a149-18c8bc6626b7",
+  "px": [
+   5954,
+   3413
+  ],
+  "aspect": 1.74,
+  "wikidata": "Q20189639",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 60817,
+  "title": "The Ship \"Favorite\" Maneuvering Off Greenock",
+  "artist": "Robert Salmon",
+  "date": "1819",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/b9795a65-89e1-4763-b61f-f7b1d2e3fd67",
+  "px": [
+   7263,
+   4197
+  ],
+  "aspect": 1.73,
+  "wikidata": "Q20184183",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 66421,
+  "title": "View on the Outskirts of Caen",
+  "artist": "Stanislas Lépine",
+  "date": "1872/1875",
+  "medium": "oil on wood",
+  "iiif": "https://api.nga.gov/iiif/6b9afa63-72ca-4160-8b92-38b8372d4544",
+  "px": [
+   6056,
+   3520
+  ],
+  "aspect": 1.72,
+  "wikidata": "Q20188759",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 66425,
+  "title": "Cliffs at Pourville",
+  "artist": "Claude Monet",
+  "date": "1882",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/31a2c319-1d47-4119-82c1-dbe8f9ed2e58",
+  "px": [
+   20692,
+   12341
+  ],
+  "aspect": 1.68,
+  "wikidata": "Q20189481",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 71023,
+  "title": "Landscape with the Flight into Egypt",
+  "artist": "Roelandt Savery",
+  "date": "1624",
+  "medium": "oil on panel",
+  "iiif": "https://api.nga.gov/iiif/b09235ce-159b-4ba8-8ae4-abe3ec6be406",
+  "px": [
+   9766,
+   5843
+  ],
+  "aspect": 1.67,
+  "wikidata": "Q20177035",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 76213,
+  "title": "Becalmed off Halfway Rock",
+  "artist": "Fitz Henry Lane",
+  "date": "1860",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/ab18bc0e-2b0e-48db-bf7a-d57f24f9c6a3",
+  "px": [
+   6618,
+   3813
+  ],
+  "aspect": 1.74,
+  "wikidata": "Q20188415",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 80803,
+  "title": "Silvio with the Wounded Dorinda",
+  "artist": "Louis Vallée",
+  "date": "165(1)?",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/5ceefccf-358b-4da6-94c2-5f2312a44ca2",
+  "px": [
+   27316,
+   16125
+  ],
+  "aspect": 1.69,
+  "wikidata": "Q20177369",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 89680,
+  "title": "A Plow Horse in a Field",
+  "artist": "Stanislas Lépine",
+  "date": "1870/1874",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/720544de-0654-4239-8b4f-b2d20ca03cd2",
+  "px": [
+   6317,
+   3544
+  ],
+  "aspect": 1.78,
+  "wikidata": "Q20188734",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 96688,
+  "title": "The Miraculous Draught of Fishes",
+  "artist": "Jacopo Bassano",
+  "date": "1545",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/f090d0ad-5d3d-4faf-a63c-8fddd765fb23",
+  "px": [
+   27309,
+   15966
+  ],
+  "aspect": 1.71,
+  "wikidata": "Q20176398",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 98872,
+  "title": "Study of Clouds over the Roman Campagna",
+  "artist": "Pierre-Henri de Valenciennes",
+  "date": "c. 1782/1785",
+  "medium": "oil on paper on cardboard",
+  "iiif": "https://api.nga.gov/iiif/049b735e-a9a4-46d9-9754-ef2a5baa1910",
+  "px": [
+   7483,
+   4365
+  ],
+  "aspect": 1.71,
+  "wikidata": "Q20179130",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 100922,
+  "title": "A Pier Overlooking Dordrecht",
+  "artist": "Aelbert Cuyp",
+  "date": "early 1640s",
+  "medium": "oil on panel",
+  "iiif": "https://api.nga.gov/iiif/d7c0003d-0fb4-4412-a35c-9338fbe8c3b1",
+  "px": [
+   18051,
+   10417
+  ],
+  "aspect": 1.73,
+  "wikidata": "Q20177181",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 100926,
+  "title": "Landscape with Herdsmen",
+  "artist": "Aelbert Cuyp",
+  "date": "mid 1650s",
+  "medium": "oil on panel",
+  "iiif": "https://api.nga.gov/iiif/75189388-085e-4751-bd3d-deadf6dd4988",
+  "px": [
+   28207,
+   16480
+  ],
+  "aspect": 1.71,
+  "wikidata": "Q20177325",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 102195,
+  "title": "Fallen Tree",
+  "artist": "Alexandre Calame",
+  "date": "1839/1845",
+  "medium": "oil on paper on canvas",
+  "iiif": "https://api.nga.gov/iiif/e6e386ba-4857-470c-b4cb-15ab7dacbcdc",
+  "px": [
+   11294,
+   6687
+  ],
+  "aspect": 1.69,
+  "wikidata": "Q20186424",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 109784,
+  "title": "View of the Mill and Bridge on the Noordwest Buitensingel in The Hague",
+  "artist": "Jacob Maris",
+  "date": "1873",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/3c7329d7-5753-4228-a465-50e6399866e9",
+  "px": [
+   11575,
+   6321
+  ],
+  "aspect": 1.83,
+  "wikidata": "Q20188769",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 117959,
+  "title": "Battle Scene",
+  "artist": "Philips Wouwerman",
+  "date": "c. 1645/1646",
+  "medium": "oil on panel",
+  "iiif": "https://api.nga.gov/iiif/82c13da6-3e14-408a-ac04-7d4f2eebfc0c",
+  "px": [
+   10180,
+   5906
+  ],
+  "aspect": 1.72,
+  "wikidata": "Q20177199",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 121618,
+  "title": "The Artist Sketching at Mount Desert, Maine",
+  "artist": "Sanford Robinson Gifford",
+  "date": "1864-1865",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/d721c70d-c45f-491c-a409-43cf241c4a0b",
+  "px": [
+   4984,
+   2869
+  ],
+  "aspect": 1.74,
+  "wikidata": "Q20188644",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 130198,
+  "title": "Second Beach, Newport",
+  "artist": "Worthington Whittredge",
+  "date": "c. 1878/1880",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/afd5c612-5852-49f1-9f10-2ce7a849e900",
+  "px": [
+   8185,
+   4872
+  ],
+  "aspect": 1.68,
+  "wikidata": "Q20188843",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 132271,
+  "title": "Still Life with Peacock Pie",
+  "artist": "Pieter Claesz",
+  "date": "1627",
+  "medium": "oil on panel",
+  "iiif": "https://api.nga.gov/iiif/41773249-b42a-4402-8040-3b57a4f679fa",
+  "px": [
+   19618,
+   11686
+  ],
+  "aspect": 1.68,
+  "wikidata": "Q20177074",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 138735,
+  "title": "Washerwomen on the Banks of the Durance",
+  "artist": "Paul Guigou",
+  "date": "1866",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/9c0e94a1-09ed-47fd-ad50-8a364d45f3e1",
+  "px": [
+   24077,
+   13413
+  ],
+  "aspect": 1.8,
+  "wikidata": "Q20188688",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 140376,
+  "title": "View of Hoorn",
+  "artist": "Abraham de Verwer",
+  "date": "c. 1650",
+  "medium": "oil on panel",
+  "iiif": "https://api.nga.gov/iiif/787d420b-974d-4949-8564-df84a9a12816",
+  "px": [
+   21936,
+   11851
+  ],
+  "aspect": 1.85,
+  "wikidata": "Q20177365",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 140728,
+  "title": "View of Bregentved Forest, Sjaeeland",
+  "artist": "Frederik Sødring",
+  "date": "mid 1830s",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/62b4f26d-a628-4f4e-b4fe-56123fc61999",
+  "px": [
+   4942,
+   2964
+  ],
+  "aspect": 1.67,
+  "wikidata": "Q20185762",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 157388,
+  "title": "A Fleet at Sea",
+  "artist": "Hendrick Cornelisz Vroom",
+  "date": "1614",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/2c50a33e-f24b-4a36-a27d-ccc2f46e0a92",
+  "px": [
+   18962,
+   10964
+  ],
+  "aspect": 1.73,
+  "wikidata": "Q111603477",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 157922,
+  "title": "Gathering Autumn Flowers",
+  "artist": "William Merritt Chase",
+  "date": "1894/1895",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/f516da35-7fce-4699-9eed-b9d7f0df8b27",
+  "px": [
+   10808,
+   5881
+  ],
+  "aspect": 1.84,
+  "wikidata": "Q20190419",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 166501,
+  "title": "A Light on the Sea",
+  "artist": "Winslow Homer",
+  "date": "1897",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/45bad99c-e7c3-49bc-be81-dc1baccaef48",
+  "px": [
+   22922,
+   13329
+  ],
+  "aspect": 1.72,
+  "wikidata": "Q20190580",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 178208,
+  "title": "Le Bas Meudon (A Curve of the Seine near Paris)",
+  "artist": "Attributed to Paul Huet",
+  "date": "c. 1824/1828",
+  "medium": "oil on wood",
+  "iiif": "https://api.nga.gov/iiif/15d2bf9f-4b1b-4518-a77d-de26a4ebda37",
+  "px": [
+   33930,
+   18938
+  ],
+  "aspect": 1.79,
+  "wikidata": "Q46626795",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 195026,
+  "title": "View of Mt. Washington",
+  "artist": "Jasper Francis Cropsey",
+  "date": "1881",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/f65285b9-3e25-4762-9f6e-3515cb551a05",
+  "px": [
+   35431,
+   19252
+  ],
+  "aspect": 1.84,
+  "wikidata": "Q46630924",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 195088,
+  "title": "After the Rain",
+  "artist": "Théodore Rousseau",
+  "date": "c. 1850",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/6c0349fd-fd07-48d4-986f-00ec8f69bb79",
+  "px": [
+   25342,
+   13786
+  ],
+  "aspect": 1.84,
+  "wikidata": "Q46627739",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 195112,
+  "title": "Lake George",
+  "artist": "John William Casilear",
+  "date": "after 1851",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/016249c7-c3d7-4203-9b7f-decf29692d6d",
+  "px": [
+   33928,
+   18800
+  ],
+  "aspect": 1.8,
+  "wikidata": "Q20653703",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 195142,
+  "title": "Sunset on the River",
+  "artist": "Charles-François Daubigny",
+  "date": "1874",
+  "medium": "oil on wood",
+  "iiif": "https://api.nga.gov/iiif/6cee81b7-71a6-4cc4-9446-2ada168eebc2",
+  "px": [
+   30920,
+   17880
+  ],
+  "aspect": 1.73,
+  "wikidata": "Q46630144",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 195170,
+  "title": "On the Coast of New Jersey",
+  "artist": "William Trost Richards",
+  "date": "1883",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/bbcdf5c0-104b-47c4-bd1c-dd4d3f66e8b7",
+  "px": [
+   44217,
+   24478
+  ],
+  "aspect": 1.81,
+  "wikidata": "Q46631157",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 195496,
+  "title": "Santa Maria della Salute",
+  "artist": "Francesco Guardi",
+  "date": "c. 1770",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/67b748de-a1f7-4281-93f6-fa854aaba690",
+  "px": [
+   12251,
+   7372
+  ],
+  "aspect": 1.66,
+  "wikidata": "Q46625483",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 195800,
+  "title": "An Evening Halt - Emigrants Moving to the West in 1840",
+  "artist": "Benjamin Franklin Reinhart",
+  "date": "1867",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/dba496a4-2789-4a21-9076-5ad0de13006b",
+  "px": [
+   42804,
+   24217
+  ],
+  "aspect": 1.77,
+  "wikidata": "Q46629559",
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 226411,
+  "title": "Still Life with Apples, Pears, Cucumbers, Figs, Plums, and a Melon",
+  "artist": "Fede Galizia",
+  "date": "c. 1625 - 1630",
+  "medium": "oil on panel",
+  "iiif": "https://api.nga.gov/iiif/92f2f8c5-9fad-4664-bb1d-8cfe4e496079",
+  "px": [
+   15588,
+   9030
+  ],
+  "aspect": 1.73,
+  "wikidata": null,
+  "fame": 0
+ },
+ {
+  "source": "nga",
+  "id": 230998,
+  "title": "American Landscape",
+  "artist": "Elizabeth Gilbert Jerome",
+  "date": "1872",
+  "medium": "oil on canvas",
+  "iiif": "https://api.nga.gov/iiif/697ccdd7-55f1-4f90-8a84-b5594d1b8adf",
+  "px": [
+   30639,
+   18270
+  ],
+  "aspect": 1.68,
+  "wikidata": null,
+  "fame": 0
+ }
+]

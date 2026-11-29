@@ -1,0 +1,662 @@
+[
+ {
+  "source": "smk",
+  "id": "KMS2099",
+  "title": "View from the Fontana Acetosa, Rome",
+  "artist": "Eckersberg, C.W.",
+  "date": "1814-1816",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9xdjMzczA2MGtfS01TMjA5OS50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMjA5OSIsIm51bSI6IiJ9XQ==/KMS2099.jpg",
+  "px": [
+   3896,
+   2283
+  ],
+  "aspect": 1.71,
+  "on_display": true,
+  "fame": 1
+ },
+ {
+  "source": "smk",
+  "id": "KMS7599",
+  "title": "Seascape with a Wreck",
+  "artist": "Dahl, J.C.",
+  "date": "1831",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi81cTQ3cnMwNG5fS01TS01TNzU5OS50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TNzU5OSIsIm51bSI6IiJ9XQ==/KMS7599.jpg",
+  "px": [
+   6254,
+   3352
+  ],
+  "aspect": 1.87,
+  "on_display": true,
+  "fame": 1
+ },
+ {
+  "source": "smk",
+  "id": "KMS3156",
+  "title": "View from a Window in Toldbodvej Looking Towards the Citadel in Copenhagen",
+  "artist": "Købke, Christen",
+  "date": "1831-1834",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi81NzEybTk4MHhfS01TMzE1Ni50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMzE1NiIsIm51bSI6IiJ9XQ==/KMS3156.jpg",
+  "px": [
+   5625,
+   3042
+  ],
+  "aspect": 1.85,
+  "on_display": true,
+  "fame": 1
+ },
+ {
+  "source": "smk",
+  "id": "KMS1167",
+  "title": "A Betrothal",
+  "artist": "Clein, Frantz",
+  "date": "1619-1622",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9ucDE5M2QxOHRfS01TS01TMTE2Ny50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMTE2NyIsIm51bSI6IiJ9XQ==/KMS1167.jpg",
+  "px": [
+   4577,
+   2754
+  ],
+  "aspect": 1.66,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMSsp832",
+  "title": "A Fancy-Dress Ball",
+  "artist": "Le Coffre, Bénoit",
+  "date": "1704-1711",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi84dzMycjg3MmJfS01Tc3A4MzIudGlmLnJlY29uc3RydWN0ZWQudGlmLmpwMi9mdWxsL2Z1bGwvMC9uYXRpdmUuanBnIiwicHVibGljX2RvbWFpbiI6dHJ1ZSwib2JqZWN0X251bWJlciI6IktNU3NwODMyIiwibnVtIjoiIn1d/KMSsp832.jpg",
+  "px": [
+   4723,
+   2632
+  ],
+  "aspect": 1.79,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS1309",
+  "title": "Midsummer's Eve in Norway",
+  "artist": "Skredsvig, Christian",
+  "date": "1886",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi80cTc3ZncxOW1fa21zMTMwOS50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMTMwOSIsIm51bSI6IiJ9XQ==/KMS1309.jpg",
+  "px": [
+   4824,
+   2544
+  ],
+  "aspect": 1.9,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMSsp424",
+  "title": "View of Utrecht",
+  "artist": "Saftleven, Herman",
+  "date": "1624-1685",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi84OTEwazAyNGhfa21zc3A0MjQudGlmLmpwMi9mdWxsL2Z1bGwvMC9uYXRpdmUuanBnIiwicHVibGljX2RvbWFpbiI6dHJ1ZSwib2JqZWN0X251bWJlciI6IktNU3NwNDI0IiwibnVtIjoiIn1d/KMSsp424.jpg",
+  "px": [
+   9976,
+   5469
+  ],
+  "aspect": 1.82,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS1963c",
+  "title": "The Foundation of the Copenhagen Fire Insurance",
+  "artist": "Abildgaard, Nicolai",
+  "date": "1786",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi81bTYwcXc1MzJfS01TMTk2M2NfY3JvcC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMTk2M2MiLCJudW0iOiIifV0=/KMS1963c.jpg",
+  "px": [
+   4815,
+   2591
+  ],
+  "aspect": 1.86,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS4215",
+  "title": "Ved Præstø Fjord i blæst",
+  "artist": "Dalgas, Carlo",
+  "date": "1847",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi8xajkyZ2I0ODBfS01Ta21zNDIxNS50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TNDIxNSIsIm51bSI6IiJ9XQ==/KMS4215.jpg",
+  "px": [
+   3424,
+   1900
+  ],
+  "aspect": 1.8,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS1971",
+  "title": "Hilly Landscape",
+  "artist": "Velde, Esaias van de",
+  "date": "1627",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi92MTE4cmswMGZfa21zMTk3MS50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMTk3MSIsIm51bSI6IiJ9XQ==/KMS1971.jpg",
+  "px": [
+   6759,
+   3757
+  ],
+  "aspect": 1.8,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS1230",
+  "title": "Spring Day in Lofoten",
+  "artist": "Sinding, Otto",
+  "date": "1882",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi90NDM1Z2c5NHBfS01TMTIzMC50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMTIzMCIsIm51bSI6IiJ9XQ==/KMS1230.jpg",
+  "px": [
+   5012,
+   2830
+  ],
+  "aspect": 1.77,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS4504",
+  "title": "An Italian Landscape with Figures and Cattle",
+  "artist": "Zais, Giuseppe",
+  "date": "1724-1784",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9jbjY5bTkxMjlfa21zNDUwNC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TNDUwNCIsIm51bSI6IiJ9XQ==/KMS4504.jpg",
+  "px": [
+   8051,
+   4335
+  ],
+  "aspect": 1.86,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS2077",
+  "title": "Idyl på heden",
+  "artist": "Wilhjelm, Johannes",
+  "date": "1908",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi93ZDM3NjAzNHZfS01Ta21zMjA3Ny50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMjA3NyIsIm51bSI6IiJ9XQ==/KMS2077.jpg",
+  "px": [
+   5530,
+   3138
+  ],
+  "aspect": 1.76,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS3698",
+  "title": "Kystlandskab. Hornbæk",
+  "artist": "Locher, Carl",
+  "date": "1866-1915",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi81cTQ3cnMyM3Zfa21zMzY5OC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMzY5OCIsIm51bSI6IiJ9XQ==/KMS3698.jpg",
+  "px": [
+   8945,
+   5327
+  ],
+  "aspect": 1.68,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS3708",
+  "title": "Kompositionsskitse til \"Et Møde i Videnskabernes Selskab\" i Videnskabernes Selskab",
+  "artist": "Krøyer, P.S.",
+  "date": "1896",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi85azQxemg4MmZfS01Ta21zMzgwOC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMzcwOCIsIm51bSI6IiJ9XQ==/KMS3708.jpg",
+  "px": [
+   3860,
+   2254
+  ],
+  "aspect": 1.71,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS1963b",
+  "title": "The Foundation of the Royal Library",
+  "artist": "Abildgaard, Nicolai",
+  "date": "1781-1784",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi83OTQwODEyNXFfS01TMTk2M2IudGlmLnJlY29uc3RydWN0ZWQudGlmLmpwMi9mdWxsL2Z1bGwvMC9uYXRpdmUuanBnIiwicHVibGljX2RvbWFpbiI6dHJ1ZSwib2JqZWN0X251bWJlciI6IktNUzE5NjNiIiwibnVtIjoiIn1d/KMS1963b.jpg",
+  "px": [
+   5154,
+   2732
+  ],
+  "aspect": 1.89,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS1084",
+  "title": "The Morning After the Battle of Isted 25 July 1850",
+  "artist": "Sonne, Jørgen V.",
+  "date": "1876",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi93dzcyYmY0MWJfS01TMTA4NC50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMTA4NCIsIm51bSI6IiJ9XQ==/KMS1084.jpg",
+  "px": [
+   3536,
+   2076
+  ],
+  "aspect": 1.7,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS1504",
+  "title": "Tågen letter over skovene ved Himmelbjerget. Tidlig efterårsmorgen",
+  "artist": "Foss, Harald",
+  "date": "1895",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9tYzg3cHY2MzJfa21zMTUwNC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMTUwNCIsIm51bSI6IiJ9XQ==/KMS1504.jpg",
+  "px": [
+   13778,
+   7947
+  ],
+  "aspect": 1.73,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS6606",
+  "title": "The Village Pond at Ring, Zealand",
+  "artist": "Ring, L.A.",
+  "date": "1890",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9oOTg5cjYzNm1fS01TNjYwNi50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TNjYwNiIsIm51bSI6IiJ9XQ==/KMS6606.jpg",
+  "px": [
+   7635,
+   4566
+  ],
+  "aspect": 1.67,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS560",
+  "title": "Italiensk landskab, i forgrunden Hagar, Ismael og en engel",
+  "artist": "Ubekendt",
+  "date": "1848",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi8xMjU3OXc0NjZfS01TNTYwLnRpZi5yZWNvbnN0cnVjdGVkLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLTVM1NjAiLCJudW0iOiIifV0=/KMS560.jpg",
+  "px": [
+   4325,
+   2396
+  ],
+  "aspect": 1.81,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS1429",
+  "title": "Affæren ved Vorbasse den 29. februar 1864",
+  "artist": "Sonne, Jørgen V.",
+  "date": "1877",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9xajcycGI4MDhfa21zMTQyOS50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMTQyOSIsIm51bSI6IiJ9XQ==/KMS1429.jpg",
+  "px": [
+   4183,
+   2320
+  ],
+  "aspect": 1.8,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS4012",
+  "title": "The Artist's Shelter on the Moors in Jutland",
+  "artist": "Smidth, Hans",
+  "date": "1908-1911",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi8yMjI3bXM3NmtfS01TNDAxMi5USUYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TNDAxMiIsIm51bSI6IiJ9XQ==/KMS4012.jpg",
+  "px": [
+   4565,
+   2554
+  ],
+  "aspect": 1.79,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS7044",
+  "title": "Fru Lina Frølich med solhat",
+  "artist": "Frølich, Lorenz",
+  "date": "1859",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9yajQzMDc2N2hfS01Ta21zNzA0NC5USUYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TNzA0NCIsIm51bSI6IiJ9XQ==/KMS7044.jpg",
+  "px": [
+   3028,
+   1808
+  ],
+  "aspect": 1.67,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS104",
+  "title": "Dutch River View",
+  "artist": "Coelenbier, Jan",
+  "date": "1615-1677",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi80ZjE2YzYzMHRfS01TMTA0LnRpZi5yZWNvbnN0cnVjdGVkLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLTVMxMDQiLCJudW0iOiIifV0=/KMS104.jpg",
+  "px": [
+   1939,
+   1087
+  ],
+  "aspect": 1.78,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMSsp214",
+  "title": "Rocky Landscape",
+  "artist": "Momper, Joos de II",
+  "date": "1613-1616",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9jODIxZ3AwMHRfS01TS01Tc3AyMTQudGlmLnJlY29uc3RydWN0ZWQudGlmLmpwMi9mdWxsL2Z1bGwvMC9uYXRpdmUuanBnIiwicHVibGljX2RvbWFpbiI6dHJ1ZSwib2JqZWN0X251bWJlciI6IktNU3NwMjE0IiwibnVtIjoiIn1d/KMSsp214.jpg",
+  "px": [
+   4831,
+   2867
+  ],
+  "aspect": 1.69,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS1813",
+  "title": "Unge kvinder. Fra venstre: Karen Bramsen; kunstnerens hustru Esther, f. Lange; Johanne Munch-Petersen.",
+  "artist": "Paulsen, Julius",
+  "date": "1904",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9nNDQ1Y2g2MWtfa21zMTgxMy50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMTgxMyIsIm51bSI6IiJ9XQ==/KMS1813.jpg",
+  "px": [
+   5906,
+   3489
+  ],
+  "aspect": 1.69,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMSsp657",
+  "title": "English Warships at Sea in a Fresh Breeze",
+  "artist": "Beecq, Jan Karel Donatus van",
+  "date": "1677",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9rdzUyamMzODRfS01Tc3A2NTcudGlmLnJlY29uc3RydWN0ZWQudGlmLmpwMi9mdWxsL2Z1bGwvMC9uYXRpdmUuanBnIiwicHVibGljX2RvbWFpbiI6dHJ1ZSwib2JqZWN0X251bWJlciI6IktNU3NwNjU3IiwibnVtIjoiIn1d/KMSsp657.jpg",
+  "px": [
+   4942,
+   2901
+  ],
+  "aspect": 1.7,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS1702",
+  "title": "Landscape at Kongens Møller, Sealand. Afternoon Light",
+  "artist": "Skovgaard, P.C.",
+  "date": "1844",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9oeDExeGo2NnBfS01TMTcwMi5USUYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMTcwMiIsIm51bSI6IiJ9XQ==/KMS1702.jpg",
+  "px": [
+   4145,
+   2310
+  ],
+  "aspect": 1.79,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS3370",
+  "title": "Cows being Watered at a Village Pond. Brofelde, Zealand",
+  "artist": "Lundbye, Johan Thomas",
+  "date": "1844",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9iODUxNXIzOTVfS01TS01TMzM3MC50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMzM3MCIsIm51bSI6IiJ9XQ==/KMS3370.jpg",
+  "px": [
+   7727,
+   4654
+  ],
+  "aspect": 1.66,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS1168",
+  "title": "The Presentation of Christ in the Temple, and the Baptism of Christ",
+  "artist": "Clein, Frantz",
+  "date": "1619-1622",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9zbjAwYjE2MjFfa21zMTE2OC50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMTE2OCIsIm51bSI6IiJ9XQ==/KMS1168.jpg",
+  "px": [
+   3714,
+   2162
+  ],
+  "aspect": 1.72,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMSsp656",
+  "title": "English Warships in a Roadstead in Calm Weather",
+  "artist": "Beecq, Jan Karel Donatus van",
+  "date": "1677",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9xejIwc3c1NjJfS01Tc3A2NTYudGlmLnJlY29uc3RydWN0ZWQudGlmLmpwMi9mdWxsL2Z1bGwvMC9uYXRpdmUuanBnIiwicHVibGljX2RvbWFpbiI6dHJ1ZSwib2JqZWN0X251bWJlciI6IktNU3NwNjU2IiwibnVtIjoiIn1d/KMSsp656.jpg",
+  "px": [
+   4689,
+   2753
+  ],
+  "aspect": 1.7,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS618",
+  "title": "Church-Goers Arriving by Boat at the Parish Church of Leksand on Siljan Lake, Sweden",
+  "artist": "Marstrand, Wilhelm",
+  "date": "1853",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9zeDYxZHEzM2NfS01TNjE4LnRpZi5yZWNvbnN0cnVjdGVkLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLTVM2MTgiLCJudW0iOiIifV0=/KMS618.jpg",
+  "px": [
+   5429,
+   3235
+  ],
+  "aspect": 1.68,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS4514",
+  "title": "The Judgement of Midas. The Musical Contest between Apollo and Marsyas",
+  "artist": "Cima da Conegliano, Giovanni Battista",
+  "date": "1507-1509",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9wYzI4OXA0NjJfa21zNDUxNC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TNDUxNCIsIm51bSI6IiJ9XQ==/KMS4514.jpg",
+  "px": [
+   11743,
+   6978
+  ],
+  "aspect": 1.68,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS3898",
+  "title": "The Doge and Grand Council in Sala del Maggior Consiglio",
+  "artist": "Canaletto",
+  "date": "1761-1765",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9iODUxNXI0MHhfa21zMzg5OF8tXzhpYml0LnRpZi5yZWNvbnN0cnVjdGVkLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLTVMzODk4IiwibnVtIjoiIn1d/KMS3898.jpg",
+  "px": [
+   4576,
+   2688
+  ],
+  "aspect": 1.7,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS1120",
+  "title": "Forårslandskab med regnbyger. Sydsjælland",
+  "artist": "Friis, Hans",
+  "date": "1879",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9yNzgxd2szNTlfS01TS01TMTEyMC50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMTEyMCIsIm51bSI6IiJ9XQ==/KMS1120.jpg",
+  "px": [
+   5082,
+   3030
+  ],
+  "aspect": 1.68,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS7552",
+  "title": "Study of a Stone Heap",
+  "artist": "Petersen, Vilhelm",
+  "date": "1843",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi84MDQ5ZzgwOWdfa21zNzU1Mi1jcm9wLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLTVM3NTUyIiwibnVtIjoiIn1d/KMS7552.jpg",
+  "px": [
+   13201,
+   7382
+  ],
+  "aspect": 1.79,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "kms7553",
+  "title": "Study of the Spires of Petri Church and Our Lady's Cathedral",
+  "artist": "Petersen, Vilhelm",
+  "date": "1841-1845",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9iMjc3NDAxM3hfa21zNzU1My50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoia21zNzU1MyIsIm51bSI6IiJ9XQ==/kms7553.jpg",
+  "px": [
+   13933,
+   8325
+  ],
+  "aspect": 1.67,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS4122",
+  "title": "Christmas Morning",
+  "artist": "Larsson, Ola",
+  "date": "1909",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9qMzg2MGM0MG5fa21zNDEyMi50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TNDEyMiIsIm51bSI6IiJ9XQ==/KMS4122.jpg",
+  "px": [
+   13063,
+   7814
+  ],
+  "aspect": 1.67,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS1211",
+  "title": "Tøvejr i en bøgeskov",
+  "artist": "Andersen-Lundby, Anders",
+  "date": "1881",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9jejMwcHc2MTVfS01TS01TMTIxMS50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMTIxMSIsIm51bSI6IiJ9XQ==/KMS1211.jpg",
+  "px": [
+   7208,
+   4267
+  ],
+  "aspect": 1.69,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS847",
+  "title": "Slaget ved Isted den 25. juli 1850",
+  "artist": "Simonsen, Niels",
+  "date": "1854",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi83czc1ZGoxODJfa21zODQ3LnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLTVM4NDciLCJudW0iOiIifV0=/KMS847.jpg",
+  "px": [
+   10168,
+   5834
+  ],
+  "aspect": 1.74,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS177",
+  "title": "Slaget på Rheden den 2. april 1801",
+  "artist": "Normann, Emil",
+  "date": "1828-1832",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi8wazIyNWYyMHBfS01TMTc3LnRpZi5yZWNvbnN0cnVjdGVkLnRpZi5qcDIvZnVsbC9mdWxsLzAvbmF0aXZlLmpwZyIsInB1YmxpY19kb21haW4iOnRydWUsIm9iamVjdF9udW1iZXIiOiJLTVMxNzciLCJudW0iOiIifV0=/KMS177.jpg",
+  "px": [
+   3876,
+   2179
+  ],
+  "aspect": 1.78,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS3998",
+  "title": "View from Bokul, Gudhjem",
+  "artist": "Larsen Stevns, Niels",
+  "date": "1929",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9jajgya2IyODhfa21zMzk5OC50aWYucmVjb25zdHJ1Y3RlZC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMzk5OCIsIm51bSI6IiJ9XQ==/KMS3998.jpg",
+  "px": [
+   4950,
+   2778
+  ],
+  "aspect": 1.78,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS1963d",
+  "title": "Standardization of Weights and Measures in 1683",
+  "artist": "Abildgaard, Nicolai",
+  "date": "1784",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9oeDExeGo1NTVfS01TMTk2M2QudGlmLnJlY29uc3RydWN0ZWQudGlmLmpwMi9mdWxsL2Z1bGwvMC9uYXRpdmUuanBnIiwicHVibGljX2RvbWFpbiI6dHJ1ZSwib2JqZWN0X251bWJlciI6IktNUzE5NjNkIiwibnVtIjoiIn1d/KMS1963d.jpg",
+  "px": [
+   4335,
+   2292
+  ],
+  "aspect": 1.89,
+  "on_display": false,
+  "fame": 0
+ },
+ {
+  "source": "smk",
+  "id": "KMS1963a",
+  "title": "The Establishment of Schools",
+  "artist": "Abildgaard, Nicolai",
+  "date": "1779-1782",
+  "image": "https://api.smk.dk/api/v1/download/W3siaW1nX3VybCI6Imh0dHBzOi8vaWlwLnNtay5kay9paWlmL2pwMi9razkxZnEzNnNfS01TMTk2M2FfY3JvcC50aWYuanAyL2Z1bGwvZnVsbC8wL25hdGl2ZS5qcGciLCJwdWJsaWNfZG9tYWluIjp0cnVlLCJvYmplY3RfbnVtYmVyIjoiS01TMTk2M2EiLCJudW0iOiIifV0=/KMS1963a.jpg",
+  "px": [
+   4871,
+   2584
+  ],
+  "aspect": 1.89,
+  "on_display": false,
+  "fame": 0
+ }
+]
