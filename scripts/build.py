@@ -107,13 +107,17 @@ def main():
             print("FAIL", key, ex)
     tr_file = ROOT / "curation/tr.json"
     trs = json.loads(tr_file.read_text()) if tr_file.exists() else {}
+    longs = {}
+    for f in sorted((ROOT / "curation/long").glob("*.json")):
+        longs.update(json.loads(f.read_text()))
     for a in result:
         t = trs.get(f"{a['source']}:{a['source_id']}", {})
         mv = (a["movement"] or [{}])[0]
         a["tv"] = {"title": t.get("title") or a["title"], "artist": "" if a["artist"] in ("Unknown", "") else a["artist"],
                    "year": t.get("year") or a["date"] or "",
                    "movement": t.get("movement") or mv.get("tr") or mv.get("en") or "",
-                   "story": t.get("story") or a.get("wiki_tr") or ""}
+                   "story": t.get("story") or a.get("wiki_tr") or "",
+                   "long": longs.get(f"{a['source']}:{a['source_id']}", "")}
         a.pop("tr", None)
     out_path.write_text(json.dumps({"version": 1, "width": W, "height": H, "artworks": result}, ensure_ascii=False, indent=2))
     print(f"{len(result)}/{len(sel)} built")
